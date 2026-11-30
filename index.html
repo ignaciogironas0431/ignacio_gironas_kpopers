@@ -7,7 +7,7 @@
 
   <!-- Fuentes de Google: Anton para títulos, Inter para texto -->
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
 
@@ -18,16 +18,16 @@
     <nav class="menu">
       <ul>
         <li><a class="activo" href="index.html">Inicio</a></li>
-        <li><a href="agenda/index.html">Agenda</a></li>
-        <li><a href="en-vivo/index.html">En vivo</a></li>
-        <li><a href="rpd/index.html">RPD</a></li>
-        <li><a href="inscripciones/index.html">Inscripciones</a></li>
-        <li><a href="fanclubs/index.html">Fanclubs</a></li>
-        <li><a href="guia/index.html">Guía</a></li>
+        <li><a href="pages/agenda.html">Agenda</a></li>
+        <li><a href="pages/en-vivo.html">En vivo</a></li>
+        <li><a href="pages/rpd.html">RPD</a></li>
+        <li><a href="pages/inscripciones.html">Inscripciones</a></li>
+        <li><a href="pages/fanclubs.html">Fanclubs</a></li>
+        <li><a href="pages/guia.html">Guía</a></li>
       </ul>
     </nav>
 
-    <a class="boton boton-borde boton-cabecera" href="fanclubs/index.html">Comunidad en WhatsApp</a>
+    <a class="boton boton-borde boton-cabecera" href="pages/fanclubs.html">Comunidad en WhatsApp</a>
   </header>
 
   <main>
@@ -35,15 +35,18 @@
     <!-- PORTADA: el evento que está pasando ahora -->
     <section class="portada">
       <div class="portada-imagen">
-        <img src="img/evento-en-curso.jpg" alt="Aniversario TXT en la Plaza Camacho">
+        <div class="cartel cartel-grande cartel-aniversario">
+          <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <b>TXT</b>
+        </div>
       </div>
       <div class="portada-texto">
         <span class="etiqueta etiqueta-ahora">Ahora en la plaza</span>
         <h1>Aniversario TXT</h1>
-        <p>Ahora: Rifa y juegos · Graderías · hasta 18:30</p>
+        <p>Ahora: Rifa y juegos · Sectores de abajo · hasta 19:00</p>
         <div class="botones">
-          <a class="boton boton-magenta" href="en-vivo/index.html">Ver qué pasa hoy</a>
-          <a class="boton boton-borde" href="en-vivo/mapa.html">Ver mapa de la plaza</a>
+          <a class="boton boton-magenta" href="pages/en-vivo.html">Ver qué pasa hoy</a>
+          <a class="boton boton-borde" href="pages/mapa.html">Ver mapa de la plaza</a>
         </div>
       </div>
     </section>
@@ -52,22 +55,22 @@
     <section class="accesos">
       <h2>¿Qué quieres hacer?</h2>
       <div class="accesos-lista">
-        <a class="acceso" href="agenda/index.html">
+        <a class="acceso" href="pages/agenda.html">
           <span class="punto magenta"></span>
           <h3>Cartelera de la semana</h3>
           <p>Todos los eventos en un lugar</p>
         </a>
-        <a class="acceso" href="en-vivo/index.html">
+        <a class="acceso" href="pages/en-vivo.html">
           <span class="punto menta"></span>
           <h3>En vivo hoy</h3>
           <p>Qué pasa ahora y dónde</p>
         </a>
-        <a class="acceso" href="rpd/index.html">
+        <a class="acceso" href="pages/rpd.html">
           <span class="punto cian"></span>
           <h3>Repertorio del RPD</h3>
           <p>Repasa antes de bailar</p>
         </a>
-        <a class="acceso" href="inscripciones/index.html">
+        <a class="acceso" href="pages/inscripciones.html">
           <span class="punto lima"></span>
           <h3>Inscribir a mi elenco</h3>
           <p>Shows y concursos abiertos</p>
@@ -79,40 +82,52 @@
     <section class="semana">
       <div class="titulo-seccion">
         <h2>Esta semana</h2>
-        <a href="agenda/index.html">Ver cartelera completa</a>
+        <a href="pages/agenda.html">Ver cartelera completa</a>
       </div>
 
       <div class="tarjetas">
         <article class="tarjeta">
-          <img src="img/evento-1.jpg" alt="RPD abierto">
+          <div class="cartel cartel-rpd">
+            <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <b>RPD</b>
+          </div>
           <span class="etiqueta">RPD abierto</span>
           <h3>RPD abierto de la plaza</h3>
-          <p>Vie 6 nov · 16:00 · Plataforma inferior</p>
-          <a href="agenda/evento.html">Ver ficha</a>
+          <p>Vie 4 dic · 16:30 · Sectores de abajo</p>
+          <a href="pages/evento.html">Ver ficha</a>
         </article>
 
         <article class="tarjeta">
-          <img src="img/evento-2.jpg" alt="Aniversario TXT">
+          <div class="cartel cartel-aniversario">
+            <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <b>TXT</b>
+          </div>
           <span class="etiqueta">Aniversario</span>
           <h3>Aniversario TXT</h3>
-          <p>Sáb 7 nov · 16:00 · Atrio central</p>
-          <a href="agenda/evento.html">Ver ficha</a>
+          <p>Sáb 5 dic · 16:30 · Sectores de abajo</p>
+          <a href="pages/evento.html">Ver ficha</a>
         </article>
 
         <article class="tarjeta">
-          <img src="img/evento-3.jpg" alt="Feria de trueque">
+          <div class="cartel cartel-trueque">
+            <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <b>TRUEQUE</b>
+          </div>
           <span class="etiqueta">Trueque</span>
           <h3>Feria de trueque</h3>
-          <p>Dom 8 nov · 15:00 · Pasillos</p>
-          <a href="agenda/evento.html">Ver ficha</a>
+          <p>Dom 6 dic · 16:30 · Sectores de abajo</p>
+          <a href="pages/evento.html">Ver ficha</a>
         </article>
 
         <article class="tarjeta">
-          <img src="img/evento-4.jpg" alt="Proyección nocturna">
+          <div class="cartel cartel-proyeccion">
+            <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <b>CINE</b>
+          </div>
           <span class="etiqueta">Proyección</span>
           <h3>Proyección nocturna</h3>
-          <p>Vie 13 nov · 19:00 · Atrio central</p>
-          <a href="agenda/evento.html">Ver ficha</a>
+          <p>Vie 11 dic · 20:00 · Sectores de arriba</p>
+          <a href="pages/evento.html">Ver ficha</a>
         </article>
       </div>
     </section>
@@ -122,13 +137,13 @@
       <article class="banner banner-guia">
         <h3>¿Primera vez en la plaza?</h3>
         <p>Cómo funciona un RPD, normas de convivencia y qué llevar.</p>
-        <a href="guia/index.html">Leer la guía</a>
+        <a href="pages/guia.html">Leer la guía</a>
       </article>
 
       <article class="banner">
         <h3>Encuentra tu fanclub</h3>
         <p>Únete a los grupos de WhatsApp que ya organizan los eventos.</p>
-        <a class="boton boton-verde" href="fanclubs/index.html">Ver fanclubs</a>
+        <a class="boton boton-verde" href="pages/fanclubs.html">Ver fanclubs</a>
       </article>
     </section>
 
@@ -139,9 +154,9 @@
     <div class="pie-arriba">
       <a class="logo" href="index.html">K-Agenda</a>
       <ul class="pie-menu">
-        <li><a href="guia/index.html">Guía de la plaza</a></li>
-        <li><a href="fanclubs/index.html">Fanclubs</a></li>
-        <li><a href="contacto/index.html">Contacto</a></li>
+        <li><a href="pages/guia.html">Guía de la plaza</a></li>
+        <li><a href="pages/fanclubs.html">Fanclubs</a></li>
+        <li><a href="pages/contacto.html">Contacto</a></li>
       </ul>
     </div>
     <div class="pie-abajo">

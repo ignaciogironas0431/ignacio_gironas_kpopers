@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cartelera · K-Agenda</title>
+
+  <!-- Fuentes de Google: Anton para títulos, Inter para texto -->
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- "../" significa: salir de la carpeta pages y buscar en la principal -->
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+  <!-- CABECERA -->
+  <header class="cabecera">
+    <a class="logo" href="../index.html">K-Agenda</a>
+
+    <nav class="menu">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a class="activo" href="agenda.html">Agenda</a></li>
+        <li><a href="en-vivo.html">En vivo</a></li>
+        <li><a href="rpd.html">RPD</a></li>
+        <li><a href="inscripciones.html">Inscripciones</a></li>
+        <li><a href="fanclubs.html">Fanclubs</a></li>
+        <li><a href="guia.html">Guía</a></li>
+      </ul>
+    </nav>
+
+    <a class="boton boton-borde boton-cabecera" href="fanclubs.html">Comunidad en WhatsApp</a>
+  </header>
+
+  <main>
+    <!-- ENCABEZADO -->
+    <section class="pagina-encabezado">
+      <a class="volver" href="../index.html">← Inicio</a>
+      <h1>Cartelera</h1>
+      <p>Todos los eventos de la comunidad K-pop en la Plaza Camacho, en un solo lugar.</p>
+    </section>
+
+    <!-- ESTA SEMANA -->
+    <section>
+      <h2>Esta semana</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="cartel cartel-rpd">
+            <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <b>RPD</b>
+          </div>
+          <span class="etiqueta">RPD abierto</span>
+          <h3>RPD abierto de la plaza</h3>
+          <p>Vie 4 dic · 16:30 · Sectores de abajo</p>
+          <a href="rpd.html">Ver repertorio</a>
+        </article>
+        <article class="tarjeta">
+          <div class="cartel cartel-aniversario">
+            <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <b>TXT</b>
+          </div>
+          <span class="etiqueta">Aniversario</span>
+          <h3>Aniversario TXT</h3>
+          <p>Sáb 5 dic · 16:30 · Sectores de abajo</p>
+          <a href="evento.html">Ver ficha</a>
+        </article>
+        <article class="tarjeta">
+          <div class="cartel cartel-trueque">
+            <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <b>TRUEQUE</b>
+          </div>
+          <span class="etiqueta">Trueque</span>
+          <h3>Feria de trueque</h3>
+          <p>Dom 6 dic · 16:30 · Sectores de abajo</p>
+          <a href="evento.html">Ver ficha</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- PRÓXIMAS SEMANAS -->
+    <section>
+      <h2>Próximas semanas</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="cartel cartel-show">
+            <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <b>COVERS</b>
+          </div>
+          <span class="etiqueta">Show de covers</span>
+          <h3>Noche de girl groups</h3>
+          <p>Vie 11 dic · 16:30 · Sectores de abajo</p>
+          <a href="formulario.html?id=noche-girl-groups">Inscribir a mi elenco</a>
+        </article>
+        <article class="tarjeta">
+          <div class="cartel cartel-proyeccion">
+            <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <b>CINE</b>
+          </div>
+          <span class="etiqueta">Proyección</span>
+          <h3>Proyección nocturna</h3>
+          <p>Vie 11 dic · 20:00 · Sectores de arriba</p>
+          <a href="evento.html">Ver ficha</a>
+        </article>
+        <article class="tarjeta">
+          <div class="cartel cartel-concurso">
+            <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <b>K-NAVIDAD</b>
+          </div>
+          <span class="etiqueta">Concurso</span>
+          <h3>Concurso K-Navidad</h3>
+          <p>Sáb 19 dic · 16:30 · Sectores de arriba (feria de Navidad)</p>
+          <a href="formulario.html?id=k-navidad">Inscribir a mi elenco</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- AVISO PARA ORGANIZADORES -->
+    <section class="banners">
+      <article class="banner">
+        <h3>¿Organizas un evento?</h3>
+        <p>Escríbenos y lo sumamos a la cartelera.</p>
+        <a href="contacto.html">Publicar mi evento</a>
+      </article>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+    <div class="pie-arriba">
+      <a class="logo" href="../index.html">K-Agenda</a>
+      <ul class="pie-menu">
+        <li><a href="guia.html">Guía de la plaza</a></li>
+        <li><a href="fanclubs.html">Fanclubs</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div class="pie-abajo">
+      <p>© 2026 K-Agenda · Hecho para la comunidad K-pop de La Paz</p>
+      <a href="#">Volver arriba</a>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ficha de canción · K-Agenda</title>
+
+  <!-- Fuentes de Google: Anton para títulos, Inter para texto -->
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- "../" significa: salir de la carpeta pages y buscar en la principal -->
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+  <!-- CABECERA -->
+  <header class="cabecera">
+    <a class="logo" href="../index.html">K-Agenda</a>
+
+    <nav class="menu">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+        <li><a href="en-vivo.html">En vivo</a></li>
+        <li><a class="activo" href="rpd.html">RPD</a></li>
+        <li><a href="inscripciones.html">Inscripciones</a></li>
+        <li><a href="fanclubs.html">Fanclubs</a></li>
+        <li><a href="guia.html">Guía</a></li>
+      </ul>
+    </nav>
+
+    <a class="boton boton-borde boton-cabecera" href="fanclubs.html">Comunidad en WhatsApp</a>
+  </header>
+
+  <main>
+    <section>
+      <a class="volver" href="rpd.html">← Repertorio del RPD</a>
+
+      <!-- Mensaje mientras carga o si algo falla -->
+      <p id="estado">Cargando canción…</p>
+
+      <!-- FICHA: el JavaScript la llena y la muestra -->
+      <article class="ficha-cancion" id="ficha" hidden>
+
+        <!-- Lado izquierdo: datos de la canción -->
+        <div class="ficha-info">
+          <span class="etiqueta" id="categoria"></span>
+          <h1 id="titulo"></h1>
+          <p class="ficha-grupo" id="grupo"></p>
+
+          <!-- Tres datos clave en cajitas -->
+          <div class="datos">
+            <div class="dato">
+              <span>Parte que suena</span>
+              <strong id="parte"></strong>
+            </div>
+            <div class="dato">
+              <span>Empieza en</span>
+              <strong id="inicio"></strong>
+            </div>
+            <div class="dato">
+              <span>Duración</span>
+              <strong id="duracion"></strong>
+            </div>
+          </div>
+
+          <!-- Nota para repasar -->
+          <p class="nota" id="nota"></p>
+
+          <div class="botones">
+            <a class="boton boton-magenta" href="rpd.html">Ver más canciones</a>
+            <a class="boton boton-borde" href="guia.html">¿Cómo funciona el RPD?</a>
+          </div>
+        </div>
+
+        <!-- Lado derecho: short de YouTube (lo pone el JavaScript) -->
+        <div class="video">
+          <iframe id="video" title="Short de la canción" allowfullscreen></iframe>
+        </div>
+
+      </article>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+    <div class="pie-arriba">
+      <a class="logo" href="../index.html">K-Agenda</a>
+      <ul class="pie-menu">
+        <li><a href="guia.html">Guía de la plaza</a></li>
+        <li><a href="fanclubs.html">Fanclubs</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div class="pie-abajo">
+      <p>© 2026 K-Agenda · Hecho para la comunidad K-pop de La Paz</p>
+      <a href="#">Volver arriba</a>
+    </div>
+  </footer>
+
+  <!-- JavaScript de esta página -->
+  <script src="../assets/js/cancion.js"></script>
+
+</body>
+</html>

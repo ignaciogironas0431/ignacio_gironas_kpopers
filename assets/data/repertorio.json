@@ -1,0 +1,64 @@
+{
+  "categorias": [
+    {
+      "nombre": "4ta generación",
+      "canciones": [
+        {
+          "id": "magnetic",
+          "titulo": "Magnetic",
+          "grupo": "ILLIT",
+          "parte": "Coro",
+          "inicio": "0:42",
+          "duracion": "1:05",
+          "nota": "Entra directo en el coro, sin intro.",
+          "video": "Knf7c9uRXzk"
+        },
+        {
+          "id": "supernova",
+          "titulo": "Supernova",
+          "grupo": "aespa",
+          "parte": "Coro + dance break",
+          "inicio": "0:50",
+          "duracion": "1:20",
+          "nota": "El dance break va completo.",
+          "video": "een6R_ThvDA"
+        },
+        {
+          "id": "chk-chk-boom",
+          "titulo": "Chk Chk Boom",
+          "grupo": "Stray Kids",
+          "parte": "Coro",
+          "inicio": "0:38",
+          "duracion": "1:00",
+          "nota": "Termina después del segundo coro.",
+          "video": "LvDuA0i3V-8"
+        }
+      ]
+    },
+    {
+      "nombre": "3ra generación",
+      "canciones": [
+        {
+          "id": "fancy",
+          "titulo": "Fancy",
+          "grupo": "TWICE",
+          "parte": "Coro",
+          "inicio": "0:45",
+          "duracion": "1:00",
+          "nota": "Suena desde el pre-coro.",
+          "video": "GOkUsMA3x6s"
+        },
+        {
+          "id": "love-shot",
+          "titulo": "Love Shot",
+          "grupo": "EXO",
+          "parte": "Coro",
+          "inicio": "0:55",
+          "duracion": "1:00",
+          "nota": "Solo la parte del coro.",
+          "video": "ZY8_g1op6u4"
+        }
+      ]
+    }
+  ]
+}

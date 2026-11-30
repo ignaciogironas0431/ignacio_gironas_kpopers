@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscripciones · K-Agenda</title>
+
+  <!-- Fuentes de Google: Anton para títulos, Inter para texto -->
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- "../" significa: salir de la carpeta pages y buscar en la principal -->
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+  <!-- CABECERA -->
+  <header class="cabecera">
+    <a class="logo" href="../index.html">K-Agenda</a>
+
+    <nav class="menu">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+        <li><a href="en-vivo.html">En vivo</a></li>
+        <li><a href="rpd.html">RPD</a></li>
+        <li><a class="activo" href="inscripciones.html">Inscripciones</a></li>
+        <li><a href="fanclubs.html">Fanclubs</a></li>
+        <li><a href="guia.html">Guía</a></li>
+      </ul>
+    </nav>
+
+    <a class="boton boton-borde boton-cabecera" href="fanclubs.html">Comunidad en WhatsApp</a>
+  </header>
+
+  <main>
+    <!-- ENCABEZADO -->
+    <section class="pagina-encabezado">
+      <a class="volver" href="../index.html">← Inicio</a>
+      <div class="cartel cartel-grande cartel-show">
+        <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <b>COVERS</b>
+      </div>
+      <h1>Inscripciones</h1>
+      <p>Convocatorias abiertas para inscribir a tu elenco. La ficha se envía al organizador por WhatsApp.</p>
+    </section>
+
+    <!-- LISTA: el JavaScript pone aquí las convocatorias del JSON -->
+    <section>
+      <h2>Convocatorias abiertas</h2>
+      <div class="tarjetas lista-convocatorias"></div>
+    </section>
+
+    <!-- PASOS -->
+    <section class="texto">
+      <h2>Cómo inscribirte</h2>
+      <ol class="pasos">
+        <li>Elige una convocatoria y revisa sus requisitos.</li>
+        <li>Llena la ficha con los datos de tu elenco.</li>
+        <li>Se abre WhatsApp con el mensaje listo: solo envíalo.</li>
+        <li>Manda tu pista como documento en el mismo chat.</li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+    <div class="pie-arriba">
+      <a class="logo" href="../index.html">K-Agenda</a>
+      <ul class="pie-menu">
+        <li><a href="guia.html">Guía de la plaza</a></li>
+        <li><a href="fanclubs.html">Fanclubs</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div class="pie-abajo">
+      <p>© 2026 K-Agenda · Hecho para la comunidad K-pop de La Paz</p>
+      <a href="#">Volver arriba</a>
+    </div>
+  </footer>
+
+  <!-- JavaScript de esta página -->
+  <script src="../assets/js/convocatorias.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,743 @@
+/* =========================================================
+   K-AGENDA · CSS base (versión simple)
+   Primero los estilos para celular.
+   Al final, con @media, los cambios para computadora.
+   ========================================================= */
+
+
+/* ---------- 1. VARIABLES ----------
+   Son los mismos colores y medidas de Figma.
+   Si cambias un color aquí, cambia en toda la página. */
+:root {
+  /* colores */
+  --magenta: #F31DAC;       /* color principal: botones y logo */
+  --cian: #2DB9FB;          /* enlaces */
+  --menta: #5EFCD4;         /* etiqueta "Ahora" */
+  --lima: #27E65F;          /* botones de WhatsApp */
+  --lavanda: #7572BB;       /* apoyo (degradado de la portada) */
+  --fondo: #090C0B;         /* fondo de la página */
+  --fondo-tarjeta: #18181D; /* fondo de tarjetas y pie */
+  --fondo-suave: #2C2C33;   /* etiquetas y fotos vacías */
+  --borde: #2C2C33;         /* líneas y bordes */
+  --texto: #FFFFFF;         /* texto principal */
+  --texto-suave: #B8B8C0;   /* texto secundario */
+
+  /* fuentes */
+  --fuente-titulos: "Anton", sans-serif;
+  --fuente-texto: "Inter", sans-serif;
+
+  /* medidas */
+  --margen: 16px;           /* espacio a los costados (celular) */
+  --radio: 16px;            /* esquinas redondeadas */
+}
+
+
+/* ---------- 2. BÁSICOS ---------- */
+* {
+  box-sizing: border-box;   /* el padding no agranda las cajas */
+}
+
+body {
+  margin: 0;
+  background-color: var(--fondo);
+  color: var(--texto);
+  font-family: var(--fuente-texto);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+/* Títulos grandes con Anton, en mayúsculas */
+h1, h2 {
+  font-family: var(--fuente-titulos);
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 1.15;
+}
+h1 { font-size: 49px; }
+h2 { font-size: 39px; }
+h3 { font-size: 20px; }
+
+a {
+  color: var(--cian);
+  text-decoration: none;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+
+/* ---------- 3. PIEZAS QUE SE REPITEN ---------- */
+
+/* Botones */
+.boton {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 999px;     /* forma de píldora */
+  font-weight: 600;
+  text-align: center;
+}
+.boton:hover { opacity: 0.85; }
+
+.boton-magenta { background-color: var(--magenta); color: var(--fondo); }
+.boton-verde   { background-color: var(--lima);    color: var(--fondo); }
+.boton-borde   { border: 2px solid var(--texto-suave); color: var(--texto); }
+
+/* Etiquetas pequeñas */
+.etiqueta {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background-color: var(--fondo-suave);
+  color: var(--texto-suave);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.etiqueta-ahora {
+  background-color: var(--menta);
+  color: var(--fondo);
+}
+
+/* Logo */
+.logo {
+  font-family: var(--fuente-titulos);
+  font-size: 28px;
+  text-transform: uppercase;
+  color: var(--magenta);
+}
+
+
+/* Carteles: reemplazan a las fotos.
+   Un degradado que se mueve (aurora) + barras de ecualizador
+   + una palabra grande. Cada tipo de evento tiene sus colores. */
+.cartel {
+  position: relative;       /* para poner las barras encima */
+  width: 100%;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-family: var(--fuente-titulos);
+  font-size: 48px;
+  text-transform: uppercase;
+  color: var(--texto);
+  overflow: hidden;
+  /* aurora: el degradado es más grande que la caja y se mueve */
+  background-size: 300% 300%;
+  animation: moverAurora 8s ease-in-out infinite;
+}
+.cartel b {
+  position: relative;       /* la palabra queda delante de las barras */
+  font-weight: 400;
+}
+.cartel-grande {
+  height: 220px;
+  border-radius: var(--radio);
+  font-size: 80px;
+}
+
+/* Colores de cada tipo (el primer color se repite al final para que el movimiento sea suave) */
+.cartel-rpd         { background-image: linear-gradient(120deg, var(--magenta), var(--lavanda), var(--cian), var(--magenta)); }
+.cartel-aniversario { background-image: linear-gradient(120deg, var(--magenta), var(--lavanda), #FF6FD0, var(--magenta)); }
+.cartel-show        { background-image: linear-gradient(120deg, var(--cian), var(--lavanda), var(--magenta), var(--cian)); }
+.cartel-guia        { background-image: linear-gradient(120deg, var(--lavanda), var(--magenta), var(--cian), var(--lavanda)); }
+.cartel-proyeccion  { background-image: linear-gradient(120deg, var(--lavanda), var(--fondo), var(--magenta), var(--lavanda)); }
+.cartel-trueque     { background-image: linear-gradient(120deg, var(--menta), var(--cian), var(--lima), var(--menta));   color: var(--fondo); }
+.cartel-concurso    { background-image: linear-gradient(120deg, var(--cian), var(--menta), var(--lavanda), var(--cian)); color: var(--fondo); }
+.cartel-fanclubs    { background-image: linear-gradient(120deg, var(--lima), var(--menta), var(--cian), var(--lima));    color: var(--fondo); }
+
+@keyframes moverAurora {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Ecualizador: barras que suben y bajan */
+.barras {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 50%;
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+  padding: 0 10px;
+  opacity: 0.3;
+}
+.barras i {
+  flex: 1;
+  height: 30%;
+  border-radius: 4px 4px 0 0;
+  background-color: var(--texto);
+  animation: saltar 0.9s ease-in-out infinite alternate;
+}
+/* en el cartel grande, barras más separadas */
+.cartel-grande .barras { gap: 10px; padding: 0 20px; }
+
+/* en los carteles de texto oscuro, las barras también son oscuras */
+.cartel-trueque .barras i,
+.cartel-concurso .barras i,
+.cartel-fanclubs .barras i { background-color: var(--fondo); }
+
+/* cada barra empieza en un momento distinto */
+.barras i:nth-child(2n) { animation-delay: 0.2s; }
+.barras i:nth-child(3n) { animation-delay: 0.45s; }
+.barras i:nth-child(5n) { animation-delay: 0.7s; }
+
+@keyframes saltar {
+  from { height: 20%; }
+  to   { height: 100%; }
+}
+
+/* Si la persona pidió "reducir movimiento" en su equipo, se detiene todo */
+@media (prefers-reduced-motion: reduce) {
+  .cartel, .barras i { animation: none; }
+}
+
+
+/* ---------- 4. CABECERA ---------- */
+.cabecera {
+  display: flex;
+  flex-wrap: wrap;          /* en celular el menú baja a otra línea */
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 16px var(--margen);
+  border-bottom: 1px solid var(--borde);
+}
+
+.menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.menu a {
+  color: var(--texto-suave);
+  font-size: 16px;
+  font-weight: 600;
+}
+.menu a.activo {
+  color: var(--texto);
+  border-bottom: 2px solid var(--magenta);
+}
+
+.boton-cabecera {
+  display: none;            /* en celular no se muestra */
+}
+
+
+/* ---------- 5. SECCIONES DE LA PÁGINA ---------- */
+
+/* Todas las secciones tienen el mismo margen a los costados */
+section {
+  padding: 32px var(--margen);
+}
+
+/* Portada */
+.portada-texto {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  margin-top: 16px;
+}
+.portada-texto p {
+  color: var(--texto-suave);
+}
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Accesos rápidos: 2 columnas en celular */
+.accesos-lista {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 16px;
+}
+.acceso {
+  padding: 16px;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  background-color: var(--fondo-tarjeta);
+  color: var(--texto);
+}
+.acceso h3 { font-size: 16px; margin-top: 10px; }
+.acceso p  { font-size: 13px; color: var(--texto-suave); }
+
+.punto {
+  display: block;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+.punto.magenta { background-color: var(--magenta); }
+.punto.menta   { background-color: var(--menta); }
+.punto.cian    { background-color: var(--cian); }
+.punto.lima    { background-color: var(--lima); }
+.punto.lavanda { background-color: var(--lavanda); }
+
+/* Esta semana */
+.titulo-seccion {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 0;
+}
+.titulo-seccion a { font-size: 13px; }
+
+.tarjetas {
+  display: grid;
+  margin-top: 16px;
+  gap: 16px;                /* 1 columna en celular */
+}
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  background-color: var(--fondo-tarjeta);
+}
+.tarjeta p {
+  font-size: 13px;
+  color: var(--texto-suave);
+}
+.tarjeta a { font-size: 13px; font-weight: 500; }
+
+/* Banners */
+.banners {
+  display: grid;
+  gap: 16px;
+  padding-bottom: 48px;
+}
+.banner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 20px;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  background-color: var(--fondo-tarjeta);
+}
+.banner p { color: var(--texto-suave); }
+.banner-guia { border-color: var(--magenta); }
+.banner-guia a { color: var(--magenta); font-weight: 600; }
+
+
+/* ---------- 6. PIE DE PÁGINA ---------- */
+.pie {
+  padding: 24px var(--margen);
+  background-color: var(--fondo-tarjeta);
+  font-size: 13px;
+}
+.pie-arriba,
+.pie-abajo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.pie-abajo { margin-top: 16px; color: var(--texto-suave); }
+.pie-menu {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.pie-menu a { color: var(--texto-suave); }
+
+
+/* ---------- 7. PÁGINAS INTERIORES ---------- */
+.volver { color: var(--texto-suave); font-size: 14px; }
+.pagina-encabezado {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+.pagina-encabezado p { color: var(--texto-suave); max-width: 640px; }
+
+
+section > .botones { margin-top: 16px; }
+section > h2 + p { margin-top: 8px; color: var(--texto-suave); }
+
+
+/* Bloques de texto (guía, cómo llegar, pasos) */
+.texto { max-width: 760px; }
+.texto h2 { margin-bottom: 12px; }
+.texto p { color: var(--texto-suave); margin-bottom: 12px; }
+.texto ul, .pasos { color: var(--texto-suave); padding-left: 20px; margin: 0 0 16px; }
+.texto li, .pasos li { margin-bottom: 8px; }
+
+/* Cronograma: una fila por actividad */
+.horario {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.horario li {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--borde);
+}
+.horario strong { display: inline-block; width: 56px; color: var(--cian); }
+.horario .etiqueta { margin-left: 8px; }
+.horario li.pasado { opacity: 0.5; }
+.horario li.ahora {
+  border-left: 4px solid var(--menta);
+  background-color: var(--fondo-tarjeta);
+}
+
+
+
+/* ---------- 8. MAPA DE LA PLAZA (hecho solo con CSS) ---------- */
+
+.mapa {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 960px;
+  padding: 10px;
+  border: 1px solid var(--borde);
+  border-radius: 24px;
+  /* fondo de puntitos */
+  background-color: #0E0E12;
+  background-image: radial-gradient(var(--borde) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+/* Calles */
+.calle {
+  padding: 8px;
+  border: 1px dashed #34343D;
+  border-radius: 999px;
+  background-color: #1F1F26;
+  color: var(--texto-suave);
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.calle-lado {
+  writing-mode: vertical-rl;    /* texto en vertical */
+  transform: rotate(180deg);
+  padding: 8px 6px;
+}
+
+.mapa-centro {
+  display: flex;
+  gap: 6px;
+}
+
+/* La plaza: una grilla con nombres para cada zona */
+.plaza {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-areas:
+    "a         a      a      b      b"
+    "nombre    nombre nombre nombre nombre"
+    "comercial c      c      d      mercado";
+  gap: 6px;
+  padding: 10px;
+  border: 1px solid rgba(94, 252, 212, 0.35);
+  border-radius: 28px;
+  background: linear-gradient(135deg, #1E1838, #0E2A26);
+}
+
+/* Cada zona va a su lugar de la grilla */
+.sector-a  { grid-area: a; }
+.sector-b  { grid-area: b; }
+.sector-c  { grid-area: c; }
+.sector-d  { grid-area: d; }
+.comercial { grid-area: comercial; }
+.mercado   { grid-area: mercado; }
+
+.plaza-nombre {
+  grid-area: nombre;
+  padding: 12px 0;
+  font-family: var(--fuente-titulos);
+  font-size: 22px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 0 0 18px var(--lavanda);   /* brillo */
+}
+
+/* Zonas de eventos: píldoras magenta con brillo */
+.zona {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 6px 8px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #FF6FD0, var(--magenta));
+  box-shadow: 0 0 24px rgba(243, 29, 172, 0.55);
+  color: var(--texto);
+  font-size: 11px;
+  font-weight: 700;
+  text-align: center;
+  transition: transform 0.2s;
+}
+.zona:hover { transform: scale(1.05); }
+
+.zona-pasillo {
+  flex: 1;
+  min-height: 56px;
+  border-radius: 20px;
+}
+
+/* Edificios */
+.edificio {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 4px;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  background-color: #17171C;
+  color: #8A8A94;
+  font-size: 9px;
+  font-weight: 600;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* Gradas: franjas lavanda que parecen escalones */
+.gradas {
+  width: 20px;
+  border-radius: 12px;
+  background-color: rgba(117, 114, 187, 0.25);
+  background-image: repeating-linear-gradient(0deg, var(--lavanda) 0 3px, transparent 3px 9px);
+}
+.gradas-lado { width: 28px; }
+
+/* Paseo de abajo */
+.paseo {
+  display: flex;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 28px;
+  background-color: #1F1F26;
+}
+
+/* Leyenda */
+.leyenda {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-top: 4px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.leyenda span { display: flex; align-items: center; gap: 8px; }
+.muestra {
+  display: inline-block;
+  width: 26px;
+  height: 16px;
+  border-radius: 8px;
+}
+.muestra-zona { background: linear-gradient(135deg, #FF6FD0, var(--magenta)); }
+
+
+/* ---------- 9. PÁGINAS CON DATOS DEL JSON ---------- */
+
+/* Ficha de canción y resumen de convocatoria */
+.ficha {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 24px;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  background-color: var(--fondo-tarjeta);
+}
+.ficha h1 { font-size: 39px; }
+.ficha p { color: var(--texto-suave); }
+
+/* Ficha de canción: datos + video
+   En celular uno debajo del otro; en computadora lado a lado */
+.ficha-cancion {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 16px;
+  padding: 24px;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  background-color: var(--fondo-tarjeta);
+}
+.ficha-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+.ficha-cancion h1 { font-size: 49px; }
+.ficha-grupo { font-size: 20px; color: var(--texto-suave); }
+
+/* Cajitas con los datos */
+.datos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  width: 100%;
+}
+.dato {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px;
+  border-radius: 12px;
+  background-color: var(--fondo-suave);
+}
+.dato span { color: var(--texto-suave); font-size: 12px; }
+.dato strong {
+  font-family: var(--fuente-titulos);
+  font-size: 25px;
+  font-weight: 400;
+  color: var(--menta);
+}
+
+/* Nota destacada */
+.nota {
+  width: 100%;
+  padding: 14px 16px;
+  border-left: 4px solid var(--magenta);
+  border-radius: 8px;
+  background-color: rgba(243, 29, 172, 0.1);
+}
+
+/* Formulario de inscripción */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 480px;
+  margin-top: 24px;
+}
+.formulario label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+}
+.formulario input {
+  padding: 12px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background-color: var(--fondo-tarjeta);
+  color: var(--texto);
+  font-size: 16px;
+}
+.formulario .aviso { color: var(--texto-suave); font-size: 13px; }
+.formulario button {
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Short de YouTube (video vertical) */
+.video { width: 100%; max-width: 340px; margin: 0 auto; }
+.video iframe {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  background-color: var(--fondo-suave);   /* se ve mientras carga */
+  border: none;
+  border-radius: var(--radio);
+}
+
+#estado { margin-top: 16px; color: var(--texto-suave); }
+
+
+/* ---------- 10. COMPUTADORA (pantallas de 900px o más) ---------- */
+@media (min-width: 900px) {
+  :root {
+    --margen: 80px;         /* más espacio a los costados */
+  }
+
+  h1 { font-size: 61px; }
+
+  .boton-cabecera { display: inline-block; }
+
+  section { padding-top: 64px; padding-bottom: 0; }
+
+  /* Portada: imagen y texto lado a lado */
+  .portada {
+    display: flex;
+    align-items: center;
+    gap: 56px;
+  }
+  .portada-imagen,
+  .portada-texto { flex: 1; }
+  .portada-texto { margin-top: 0; }
+  .portada-texto p { font-size: 20px; }
+
+  .accesos-lista { grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .acceso { padding: 24px; }
+  .acceso h3 { font-size: 20px; }
+  .punto { width: 40px; height: 40px; }
+
+  .tarjetas { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+  .tarjeta { padding: 24px; }
+
+  .banners { grid-template-columns: 1fr 1fr; gap: 24px; padding-bottom: 80px; }
+  .banner { padding: 32px; }
+  .banner h3 { font-size: 25px; }
+  .titulo-seccion a { font-size: 16px; }
+
+  .pie { padding: 40px var(--margen); }
+
+  .ficha h1 { font-size: 49px; }
+
+  /* Ficha de canción: datos a la izquierda, video a la derecha */
+  .ficha-cancion {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 48px;
+    align-items: center;
+    padding: 40px;
+  }
+  .ficha-cancion h1 { font-size: 61px; }
+  .dato { padding: 16px; }
+  .dato span { font-size: 13px; }
+  .dato strong { font-size: 31px; }
+
+  /* Mapa: más grande en computadora */
+  .mapa { padding: 16px; gap: 10px; }
+  .mapa-centro, .paseo { gap: 10px; }
+  .plaza { gap: 12px; padding: 20px; }
+  .plaza-nombre { font-size: 36px; }
+  .zona { min-height: 48px; padding: 10px 16px; font-size: 13px; }
+  .zona-pasillo, .edificio { min-height: 72px; }
+  .edificio { font-size: 11px; }
+  .gradas { width: 40px; }
+  .gradas-lado { width: 54px; }
+  .cartel { font-size: 48px; }
+  .cartel-grande { height: 400px; font-size: 140px; }
+}

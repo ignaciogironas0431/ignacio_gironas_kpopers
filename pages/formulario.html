@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscribe a tu elenco · K-Agenda</title>
+
+  <!-- Fuentes de Google: Anton para títulos, Inter para texto -->
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- "../" significa: salir de la carpeta pages y buscar en la principal -->
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+  <!-- CABECERA -->
+  <header class="cabecera">
+    <a class="logo" href="../index.html">K-Agenda</a>
+
+    <nav class="menu">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+        <li><a href="en-vivo.html">En vivo</a></li>
+        <li><a href="rpd.html">RPD</a></li>
+        <li><a class="activo" href="inscripciones.html">Inscripciones</a></li>
+        <li><a href="fanclubs.html">Fanclubs</a></li>
+        <li><a href="guia.html">Guía</a></li>
+      </ul>
+    </nav>
+
+    <a class="boton boton-borde boton-cabecera" href="fanclubs.html">Comunidad en WhatsApp</a>
+  </header>
+
+  <main>
+    <section>
+      <a class="volver" href="inscripciones.html">← Convocatorias</a>
+
+      <!-- Mensaje mientras carga o si algo falla -->
+      <p id="estado">Cargando convocatoria…</p>
+
+      <!-- RESUMEN: el JavaScript lo llena con la convocatoria elegida -->
+      <article class="ficha" id="resumen" hidden>
+        <span class="etiqueta">Te estás inscribiendo en</span>
+        <h1 id="evento"></h1>
+        <p id="fecha"></p>
+        <p id="cierre"></p>
+        <p id="requisitos"></p>
+      </article>
+
+      <!-- FORMULARIO: al enviar, se abre WhatsApp con el mensaje listo -->
+      <form class="formulario" id="formulario" hidden>
+        <label>Nombre del elenco
+          <input type="text" name="elenco" required>
+        </label>
+        <label>Tu nombre (representante)
+          <input type="text" name="representante" required>
+        </label>
+        <label>Número de integrantes
+          <input type="number" name="integrantes" min="1" required>
+        </label>
+        <label>Canción que van a bailar
+          <input type="text" name="cancion" required>
+        </label>
+        <p class="aviso">La pista no se sube aquí: la mandas después por WhatsApp como documento.</p>
+        <button class="boton boton-verde" type="submit">Enviar por WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+    <div class="pie-arriba">
+      <a class="logo" href="../index.html">K-Agenda</a>
+      <ul class="pie-menu">
+        <li><a href="guia.html">Guía de la plaza</a></li>
+        <li><a href="fanclubs.html">Fanclubs</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div class="pie-abajo">
+      <p>© 2026 K-Agenda · Hecho para la comunidad K-pop de La Paz</p>
+      <a href="#">Volver arriba</a>
+    </div>
+  </footer>
+
+  <!-- JavaScript de esta página -->
+  <script src="../assets/js/formulario.js"></script>
+
+</body>
+</html>

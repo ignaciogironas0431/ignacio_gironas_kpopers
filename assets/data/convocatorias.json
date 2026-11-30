@@ -1,0 +1,44 @@
+{
+  "categorias": [
+    {
+      "nombre": "Shows de covers",
+      "convocatorias": [
+        {
+          "id": "aniversario-txt",
+          "evento": "Aniversario TXT",
+          "fecha": "Sáb 5 dic · 16:30",
+          "lugar": "Sectores de abajo",
+          "cierre": "Mar 1 dic",
+          "cupos": 12,
+          "requisitos": "Mínimo 3 integrantes. Canción de TXT. Máximo 4 minutos.",
+          "whatsapp": "59170000000"
+        },
+        {
+          "id": "noche-girl-groups",
+          "evento": "Noche de girl groups",
+          "fecha": "Vie 11 dic · 16:30",
+          "lugar": "Sectores de abajo",
+          "cierre": "Lun 7 dic",
+          "cupos": 10,
+          "requisitos": "Cualquier girl group. Máximo 3 minutos 30 segundos.",
+          "whatsapp": "59170000000"
+        }
+      ]
+    },
+    {
+      "nombre": "Concursos",
+      "convocatorias": [
+        {
+          "id": "k-navidad",
+          "evento": "Concurso K-Navidad",
+          "fecha": "Sáb 19 dic · 16:30",
+          "lugar": "Sectores de arriba (feria de Navidad)",
+          "cierre": "Sáb 12 dic",
+          "cupos": 8,
+          "requisitos": "Elenco de 2 o más. Vestuario temático de Navidad.",
+          "whatsapp": "59171111111"
+        }
+      ]
+    }
+  ]
+}

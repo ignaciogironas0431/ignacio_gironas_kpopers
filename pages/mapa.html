@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa de la plaza · K-Agenda</title>
+
+  <!-- Fuentes de Google: Anton para títulos, Inter para texto -->
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- "../" significa: salir de la carpeta pages y buscar en la principal -->
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+  <!-- CABECERA -->
+  <header class="cabecera">
+    <a class="logo" href="../index.html">K-Agenda</a>
+
+    <nav class="menu">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+        <li><a class="activo" href="en-vivo.html">En vivo</a></li>
+        <li><a href="rpd.html">RPD</a></li>
+        <li><a href="inscripciones.html">Inscripciones</a></li>
+        <li><a href="fanclubs.html">Fanclubs</a></li>
+        <li><a href="guia.html">Guía</a></li>
+      </ul>
+    </nav>
+
+    <a class="boton boton-borde boton-cabecera" href="fanclubs.html">Comunidad en WhatsApp</a>
+  </header>
+
+  <main>
+    <!-- ENCABEZADO -->
+    <section class="pagina-encabezado">
+      <a class="volver" href="en-vivo.html">← En vivo hoy</a>
+      <h1>Mapa de la plaza</h1>
+      <p>Los sectores de la Plaza Camacho y cuándo se usa cada uno.</p>
+    </section>
+
+    <!-- MAPA HECHO CON CSS GRID -->
+    <section>
+        <div class="mapa">
+
+          <!-- Calle de arriba -->
+          <div class="calle">Av. Camacho</div>
+
+          <!-- Centro: calle Bueno + plaza + gradas -->
+          <div class="mapa-centro">
+            <div class="calle calle-lado">Bueno</div>
+
+            <!-- La plaza: cada zona ocupa su lugar en la grilla -->
+            <div class="plaza">
+              <a class="zona sector-a" href="#arriba">Sector A</a>
+              <a class="zona sector-b" href="#arriba">Sector B</a>
+              <p class="plaza-nombre">Plaza Camacho</p>
+              <div class="edificio comercial">Centro comercial</div>
+              <a class="zona sector-c" href="#arriba">Sector C</a>
+              <a class="zona sector-d" href="#arriba">Sector D</a>
+              <div class="edificio mercado">Mercado Camacho</div>
+            </div>
+
+            <div class="gradas gradas-lado"></div>
+          </div>
+
+          <!-- Paseo de abajo: pasillos con gradas entre ellos -->
+          <div class="paseo">
+            <a class="zona zona-pasillo" href="#abajo">Sector E</a>
+            <div class="gradas"></div>
+            <a class="zona zona-pasillo" href="#abajo">Sector F</a>
+            <div class="gradas"></div>
+            <a class="zona zona-pasillo" href="#abajo">Sector G</a>
+          </div>
+          <div class="calle">P.º Núñez del Prado</div>
+
+          <!-- Leyenda -->
+          <div class="leyenda">
+            <span><i class="muestra muestra-zona"></i> Zonas de eventos</span>
+            <span><i class="muestra gradas"></i> Gradas</span>
+          </div>
+
+        </div>
+    </section>
+
+    <!-- ZONAS -->
+    <section>
+      <h2>¿Qué sector se usa?</h2>
+      <p>Los sectores no son fijos para un tipo de evento: depende de la hora y de si hay feria.</p>
+      <div class="accesos-lista">
+        <article class="acceso" id="abajo">
+          <span class="punto magenta"></span>
+          <h3>Sectores de abajo · E, F, G</h3>
+          <p>Se usan de 16:30 a 20:00. Aquí empieza casi todo: covers, RPD, trueque y juegos.</p>
+        </article>
+        <article class="acceso" id="arriba">
+          <span class="punto cian"></span>
+          <h3>Sectores de arriba · A, B, C, D</h3>
+          <p>Desde las 20:00 el evento sube a la plaza.</p>
+        </article>
+        <article class="acceso" id="ferias">
+          <span class="punto menta"></span>
+          <h3>Días de feria</h3>
+          <p>En Alasitas o la feria de Navidad, la feria ocupa los de abajo y todo pasa a los de arriba.</p>
+        </article>
+        <article class="acceso" id="gradas">
+          <span class="punto lavanda"></span>
+          <h3>Gradas</h3>
+          <p>Para sentarse, mirar y descansar.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CÓMO LLEGAR -->
+    <section class="texto">
+      <h2>Cómo llegar</h2>
+      <p>La Plaza Camacho está en el centro de La Paz, sobre la avenida Camacho. La mayoría de los eventos son los fines de semana por la tarde.</p>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+    <div class="pie-arriba">
+      <a class="logo" href="../index.html">K-Agenda</a>
+      <ul class="pie-menu">
+        <li><a href="guia.html">Guía de la plaza</a></li>
+        <li><a href="fanclubs.html">Fanclubs</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div class="pie-abajo">
+      <p>© 2026 K-Agenda · Hecho para la comunidad K-pop de La Paz</p>
+      <a href="#">Volver arriba</a>
+    </div>
+  </footer>
+
+</body>
+</html>
