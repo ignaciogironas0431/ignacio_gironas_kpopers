@@ -57,7 +57,7 @@ h1, h2 {
   text-transform: uppercase;
   line-height: 1.15;
 }
-h1 { font-size: 49px; }
+h1 { font-size: 49px; overflow-wrap: break-word; }
 h2 { font-size: 39px; }
 h3 { font-size: 20px; }
 
@@ -69,6 +69,11 @@ a {
 img {
   width: 100%;
   display: block;
+}
+
+/* Lo que el JavaScript oculta (filtros, buscador) */
+[hidden] {
+  display: none !important;
 }
 
 
@@ -321,6 +326,7 @@ section {
   color: var(--texto-suave);
 }
 .tarjeta a { font-size: 13px; font-weight: 500; }
+.tarjeta a.cartel { font-size: 48px; font-weight: 400; }  /* el cartel también es enlace */
 
 /* Banners */
 .banners {
@@ -383,34 +389,308 @@ section > .botones { margin-top: 16px; }
 section > h2 + p { margin-top: 8px; color: var(--texto-suave); }
 
 
-/* Bloques de texto (guía, cómo llegar, pasos) */
+/* Bloques de texto */
 .texto { max-width: 760px; }
 .texto h2 { margin-bottom: 12px; }
 .texto p { color: var(--texto-suave); margin-bottom: 12px; }
-.texto ul, .pasos { color: var(--texto-suave); padding-left: 20px; margin: 0 0 16px; }
-.texto li, .pasos li { margin-bottom: 8px; }
+
+
+/* ---------- 8. PIEZAS DE LAS PÁGINAS ---------- */
+
+/* Encabezado con algo a la derecha (botón, filtros, buscador) */
+.encabezado-fila {
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+}
+.encabezado-fila > div:first-child {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+/* Subtítulos en Inter (los h2 normales van en Anton) */
+.subtitulo {
+  font-family: var(--fuente-texto);
+  font-size: 20px;
+  font-weight: 600;
+  text-transform: none;
+}
+.lead { color: var(--texto-suave); }
+.legend { color: var(--texto-suave); font-weight: 600; }
+.destacado { color: var(--texto) !important; font-weight: 600; }
+.enlace { font-size: 13px; }
+
+/* Caja: tarjeta grande para columnas laterales */
+.caja {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 24px;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  background-color: var(--fondo-tarjeta);
+}
+.caja p { color: var(--texto-suave); }
+.caja .boton { width: 100%; }
+
+/* Columnas con aside: en celular una debajo de otra */
+.con-aside,
+.con-aside-derecha {
+  display: grid;
+  gap: 32px;
+  align-items: start;
+}
+.evento-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+/* Filtros (botones tipo píldora) y chips */
+.filtros,
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.filtro,
+.chip {
+  padding: 8px 16px;
+  border: 1px solid var(--texto-suave);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--texto);
+  font-family: inherit;
+  font-size: 13px;
+}
+.filtro { cursor: pointer; }
+.filtro.activo {
+  border-color: var(--magenta);
+  background-color: var(--magenta);
+  color: var(--fondo);
+  font-weight: 600;
+}
+
+/* Aviso con una "i" al inicio */
+.aviso {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background-color: var(--fondo-suave);
+  color: var(--texto);
+  font-size: 13px;
+}
+.aviso::before {
+  content: "i";
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: var(--lavanda);
+  font-weight: 700;
+}
+
+/* Selector de mes */
+.semana {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 10px 20px;
+  border: 1px solid var(--texto-suave);
+  border-radius: 999px;
+  font-weight: 600;
+}
+.semana button {
+  border: none;
+  background: none;
+  color: var(--texto);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Cartelera: un bloque por día */
+.dias { display: grid; gap: 32px; }
 
 /* Cronograma: una fila por actividad */
 .horario {
-  margin: 16px 0 0;
+  display: grid;
+  gap: 8px;
+  width: 100%;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 .horario li {
-  padding: 14px 16px;
-  border-bottom: 1px solid var(--borde);
-}
-.horario strong { display: inline-block; width: 56px; color: var(--cian); }
-.horario .etiqueta { margin-left: 8px; }
-.horario li.pasado { opacity: 0.5; }
-.horario li.ahora {
-  border-left: 4px solid var(--menta);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px 20px;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
   background-color: var(--fondo-tarjeta);
 }
+.horario strong { font-size: 20px; color: var(--cian); }
+.horario div { flex: 1; display: flex; flex-direction: column; }
+.horario b { font-weight: 600; }
+.horario small { font-size: 13px; color: var(--texto-suave); }
+.horario li.pasado { opacity: 0.5; }
+.horario li.ahora {
+  border: 2px solid var(--menta);
+  background-color: rgba(243, 29, 172, 0.15);
+}
+
+/* Datos del evento */
+.datos-evento { display: grid; gap: 12px; width: 100%; margin: 0; }
+.datos-evento dt { font-size: 13px; color: var(--texto-suave); }
+.datos-evento dd { margin: 0; font-weight: 600; }
+
+/* Pasos numerados */
+.pasos {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.pasos li { display: flex; align-items: center; gap: 12px; }
+.numero {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--magenta);
+  color: var(--fondo);
+  font-weight: 700;
+}
+
+/* Lista con puntos */
+.lista { margin: 0; padding-left: 20px; color: var(--texto-suave); }
+.lista li { margin-bottom: 8px; }
+
+/* Convocatoria: barra de cupos */
+.convocatoria .info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+.cupos { display: grid; gap: 8px; width: 100%; }
+.barra {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 4px;
+  background-color: var(--fondo-suave);
+}
+.barra span {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background-color: var(--magenta);
+}
+.convocatoria .boton { width: 100%; }
+
+/* Campos de formulario y buscadores */
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  font-weight: 600;
+}
+.campo input,
+.campo select {
+  padding: 12px 14px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background-color: var(--fondo-tarjeta);
+  color: var(--texto);
+  font-family: inherit;
+  font-size: 16px;
+}
+.campos { display: grid; gap: 20px; }
+.paso {
+  color: var(--magenta);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Fanclubs */
+.fanclub-top { display: flex; align-items: center; gap: 12px; }
+.logo-fanclub {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--lavanda);
+  font-size: 13px;
+  font-weight: 700;
+}
+.fanclub .boton { width: 100%; }
+.redes { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; }
+
+/* Preguntas frecuentes: <details> se abre y cierra solo */
+.preguntas { display: grid; gap: 12px; }
+details {
+  padding: 16px 20px;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  background-color: var(--fondo-tarjeta);
+}
+summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; color: var(--magenta); font-size: 20px; }
+details[open] summary::after { content: "−"; }
+details p { margin-top: 8px; color: var(--texto-suave); }
+
+/* Mapa en la columna lateral */
+.caja .mapa { width: 100%; }
+.sector h3 { font-size: 16px; }
+.sector p { font-size: 13px; }
+
+/* Contacto */
+.contacto-info,
+.canales {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.accesos-dos { grid-template-columns: 1fr; margin-top: 0; }
+.canales p { color: var(--texto-suave); font-size: 13px; }
+.datos-enviar {
+  width: 100%;
+  padding: 16px;
+  border-radius: 12px;
+  background-color: var(--fondo-suave);
+}
+.datos-enviar h3 { font-size: 16px; }
 
 
-
-/* ---------- 8. MAPA DE LA PLAZA (hecho solo con CSS) ---------- */
+/* ---------- 9. MAPA DE LA PLAZA (hecho solo con CSS) ---------- */
 
 .mapa {
   display: flex;
@@ -563,7 +843,7 @@ section > h2 + p { margin-top: 8px; color: var(--texto-suave); }
 .muestra-zona { background: linear-gradient(135deg, #FF6FD0, var(--magenta)); }
 
 
-/* ---------- 9. PÁGINAS CON DATOS DEL JSON ---------- */
+/* ---------- 10. PÁGINAS CON DATOS DEL JSON ---------- */
 
 /* Ficha de canción y resumen de convocatoria */
 .ficha {
@@ -637,30 +917,29 @@ section > h2 + p { margin-top: 8px; color: var(--texto-suave); }
 .formulario {
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  max-width: 480px;
-  margin-top: 24px;
+  gap: 20px;
 }
-.formulario label {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  font-weight: 600;
-}
-.formulario input {
-  padding: 12px;
-  border: 1px solid var(--borde);
-  border-radius: 8px;
-  background-color: var(--fondo-tarjeta);
-  color: var(--texto);
-  font-size: 16px;
-}
-.formulario .aviso { color: var(--texto-suave); font-size: 13px; }
 .formulario button {
   border: none;
+  font-family: inherit;
   font-size: 16px;
   cursor: pointer;
 }
+
+/* Ficha de canción: columna del video y tabla de conteo */
+.video-col { display: flex; flex-direction: column; gap: 12px; }
+.canciones { display: flex; justify-content: space-between; font-size: 13px; }
+.conteo {
+  width: 100%;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+}
+.conteo td { padding: 12px 16px; border-bottom: 1px solid var(--borde); }
+.conteo tr:last-child td { border-bottom: none; }
+.conteo td:first-child { width: 90px; color: var(--menta); font-weight: 600; }
 
 /* Short de YouTube (video vertical) */
 .video { width: 100%; max-width: 340px; margin: 0 auto; }
@@ -675,7 +954,7 @@ section > h2 + p { margin-top: 8px; color: var(--texto-suave); }
 #estado { margin-top: 16px; color: var(--texto-suave); }
 
 
-/* ---------- 10. COMPUTADORA (pantallas de 900px o más) ---------- */
+/* ---------- 11. COMPUTADORA (pantallas de 900px o más) ---------- */
 @media (min-width: 900px) {
   :root {
     --margen: 80px;         /* más espacio a los costados */
@@ -715,10 +994,10 @@ section > h2 + p { margin-top: 8px; color: var(--texto-suave); }
 
   .ficha h1 { font-size: 49px; }
 
-  /* Ficha de canción: datos a la izquierda, video a la derecha */
+  /* Ficha de canción: video a la izquierda, datos a la derecha */
   .ficha-cancion {
     display: grid;
-    grid-template-columns: 1fr 340px;
+    grid-template-columns: 340px 1fr;
     gap: 48px;
     align-items: center;
     padding: 40px;
@@ -728,16 +1007,47 @@ section > h2 + p { margin-top: 8px; color: var(--texto-suave); }
   .dato span { font-size: 13px; }
   .dato strong { font-size: 31px; }
 
-  /* Mapa: más grande en computadora */
-  .mapa { padding: 16px; gap: 10px; }
-  .mapa-centro, .paseo { gap: 10px; }
-  .plaza { gap: 12px; padding: 20px; }
-  .plaza-nombre { font-size: 36px; }
-  .zona { min-height: 48px; padding: 10px 16px; font-size: 13px; }
-  .zona-pasillo, .edificio { min-height: 72px; }
-  .edificio { font-size: 11px; }
-  .gradas { width: 40px; }
-  .gradas-lado { width: 54px; }
+  /* Mapa: más grande en computadora (menos el mapa chico de En vivo) */
+  .mapa:not(.mapa-mini) { padding: 16px; gap: 10px; }
+  .mapa:not(.mapa-mini) .mapa-centro,
+  .mapa:not(.mapa-mini) .paseo { gap: 10px; }
+  .mapa:not(.mapa-mini) .plaza { gap: 12px; padding: 20px; }
+  .mapa:not(.mapa-mini) .plaza-nombre { font-size: 36px; }
+  .mapa:not(.mapa-mini) .zona { min-height: 48px; padding: 10px 16px; font-size: 13px; }
+  .mapa:not(.mapa-mini) .zona-pasillo,
+  .mapa:not(.mapa-mini) .edificio { min-height: 72px; }
+  .mapa:not(.mapa-mini) .edificio { font-size: 11px; }
+  .mapa:not(.mapa-mini) .gradas { width: 40px; }
+  .mapa:not(.mapa-mini) .gradas-lado { width: 54px; }
+
+  /* Columnas con aside */
+  .con-aside { grid-template-columns: 300px 1fr; }
+  .con-aside-derecha { grid-template-columns: 1fr 400px; gap: 48px; }
+  .subtitulo { font-size: 25px; }
+  .caja .subtitulo { font-size: 20px; }
+  .lead { font-size: 20px; }
+
+  /* Cartelera: días uno al lado del otro, tarjetas de 300px */
+  .dias { display: flex; flex-wrap: wrap; gap: 32px 24px; }
+  .dia .tarjetas { display: flex; gap: 24px; }
+  .dia .tarjeta { width: 300px; }
+
+  /* Repertorio: 3 columnas al lado de los filtros */
+  .lista-repertorio { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 0; }
+
+  /* Convocatorias en fila */
+  .lista-convocatorias { grid-template-columns: 1fr; }
+  .convocatoria { flex-direction: row; align-items: center; gap: 32px; }
+  .convocatoria .cartel { flex-shrink: 0; width: 180px; height: 110px; font-size: 34px; }
+  .convocatoria .info { flex: 1; }
+  .convocatoria .cupos { width: 220px; }
+  .convocatoria .boton { width: auto; }
+
+  .campos { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .fanclubs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .guia { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .accesos-dos { grid-template-columns: 1fr 1fr; }
+  .encabezado-fila .campo { width: 320px; }
   .cartel { font-size: 48px; }
   .cartel-grande { height: 400px; font-size: 140px; }
 }

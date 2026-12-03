@@ -7,7 +7,7 @@
 
 /* ===== 1. ELEMENTOS DE LA PÁGINA ===== */
 const estado = document.querySelector("#estado");
-const resumen = document.querySelector("#resumen");
+const inscripcion = document.querySelector("#inscripcion");
 const formulario = document.querySelector("#formulario");
 
 // Aquí guardamos la convocatoria cuando la encontremos
@@ -25,18 +25,19 @@ async function cargarConvocatoria() {
   const datos = await respuesta.json();
 
   for (const categoria of datos.categorias) {
-    for (const convocatoria of categoria.convocatorias) {
-      if (convocatoria.id === id) {
-        elegida = convocatoria;
+    for (const c of categoria.convocatorias) {
+      if (c.id === id) {
+        elegida = c;
 
-        document.querySelector("#evento").textContent = convocatoria.evento;
-        document.querySelector("#fecha").textContent = convocatoria.fecha + " · " + convocatoria.lugar;
-        document.querySelector("#cierre").textContent = "Cierra el " + convocatoria.cierre + " · " + convocatoria.cupos + " cupos";
-        document.querySelector("#requisitos").textContent = convocatoria.requisitos;
+        document.querySelector("#cartel").className = "cartel cartel-" + c.cartel;
+        document.querySelector("#palabra").textContent = c.palabra;
+        document.querySelector("#evento").textContent = c.evento;
+        document.querySelector("#fecha").textContent = c.fecha + " · " + c.lugar;
+        document.querySelector("#cierre").textContent = "Cierra el " + c.cierre + " · " + c.cupos + " cupos";
+        document.querySelector("#requisitos").textContent = c.requisitos;
 
-        estado.textContent = "";
-        resumen.hidden = false;
-        formulario.hidden = false;
+        estado.hidden = true;
+        inscripcion.hidden = false;
         return;
       }
     }
@@ -54,9 +55,11 @@ formulario.addEventListener("submit", function (evento) {
   const mensaje =
     "¡Hola! Quiero inscribir a mi elenco en " + elegida.evento + "\n" +
     "Elenco: " + formulario.elenco.value + "\n" +
-    "Representante: " + formulario.representante.value + "\n" +
     "Integrantes: " + formulario.integrantes.value + "\n" +
-    "Canción: " + formulario.cancion.value;
+    "Categoría: " + formulario.categoria.value + "\n" +
+    "Canción: " + formulario.cancion.value + "\n" +
+    "Duración de la pista: " + formulario.duracion.value + "\n" +
+    "Representante: " + formulario.representante.value;
 
   // Abrimos WhatsApp con el mensaje listo y pasamos a la confirmación
   const enlace = "https://wa.me/" + elegida.whatsapp + "?text=" + encodeURIComponent(mensaje);

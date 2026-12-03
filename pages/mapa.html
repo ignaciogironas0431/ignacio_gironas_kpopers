@@ -34,23 +34,17 @@
   <main>
     <!-- ENCABEZADO -->
     <section class="pagina-encabezado">
-      <a class="volver" href="en-vivo.html">← En vivo hoy</a>
+      <a class="volver" href="en-vivo.html">← Cronograma del día</a>
       <h1>Mapa de la plaza</h1>
       <p>Los sectores de la Plaza Camacho y cuándo se usa cada uno.</p>
     </section>
 
-    <!-- MAPA HECHO CON CSS GRID -->
-    <section>
+    <!-- MAPA A LA IZQUIERDA, SECTORES A LA DERECHA -->
+    <section class="con-aside-derecha">
         <div class="mapa">
-
-          <!-- Calle de arriba -->
           <div class="calle">Av. Camacho</div>
-
-          <!-- Centro: calle Bueno + plaza + gradas -->
           <div class="mapa-centro">
             <div class="calle calle-lado">Bueno</div>
-
-            <!-- La plaza: cada zona ocupa su lugar en la grilla -->
             <div class="plaza">
               <a class="zona sector-a" href="#arriba">Sector A</a>
               <a class="zona sector-b" href="#arriba">Sector B</a>
@@ -60,11 +54,8 @@
               <a class="zona sector-d" href="#arriba">Sector D</a>
               <div class="edificio mercado">Mercado Camacho</div>
             </div>
-
             <div class="gradas gradas-lado"></div>
           </div>
-
-          <!-- Paseo de abajo: pasillos con gradas entre ellos -->
           <div class="paseo">
             <a class="zona zona-pasillo" href="#abajo">Sector E</a>
             <div class="gradas"></div>
@@ -73,48 +64,41 @@
             <a class="zona zona-pasillo" href="#abajo">Sector G</a>
           </div>
           <div class="calle">P.º Núñez del Prado</div>
-
-          <!-- Leyenda -->
           <div class="leyenda">
             <span><i class="muestra muestra-zona"></i> Zonas de eventos</span>
             <span><i class="muestra gradas"></i> Gradas</span>
           </div>
-
         </div>
-    </section>
 
-    <!-- ZONAS -->
-    <section>
-      <h2>¿Qué sector se usa?</h2>
-      <p>Los sectores no son fijos para un tipo de evento: depende de la hora y de si hay feria.</p>
-      <div class="accesos-lista">
-        <article class="acceso" id="abajo">
-          <span class="punto magenta"></span>
+      <aside class="caja">
+        <h2 class="subtitulo">¿Qué sector se usa?</h2>
+        <div class="sector" id="abajo">
           <h3>Sectores de abajo · E, F, G</h3>
-          <p>Se usan de 16:30 a 20:00. Aquí empieza casi todo: covers, RPD, trueque y juegos.</p>
-        </article>
-        <article class="acceso" id="arriba">
-          <span class="punto cian"></span>
+          <p>De 16:30 a 20:00. Aquí empieza casi todo: covers, RPD, trueque y juegos.</p>
+        </div>
+        <div class="sector" id="arriba">
           <h3>Sectores de arriba · A, B, C, D</h3>
           <p>Desde las 20:00 el evento sube a la plaza.</p>
-        </article>
-        <article class="acceso" id="ferias">
-          <span class="punto menta"></span>
+        </div>
+        <div class="sector" id="ferias">
           <h3>Días de feria</h3>
           <p>En Alasitas o la feria de Navidad, la feria ocupa los de abajo y todo pasa a los de arriba.</p>
-        </article>
-        <article class="acceso" id="gradas">
-          <span class="punto lavanda"></span>
+        </div>
+        <div class="sector" id="gradas">
           <h3>Gradas</h3>
           <p>Para sentarse, mirar y descansar.</p>
-        </article>
-      </div>
-    </section>
+        </div>
 
-    <!-- CÓMO LLEGAR -->
-    <section class="texto">
-      <h2>Cómo llegar</h2>
-      <p>La Plaza Camacho está en el centro de La Paz, sobre la avenida Camacho. La mayoría de los eventos son los fines de semana por la tarde.</p>
+        <p class="legend">Servicios cerca</p>
+        <div class="chips">
+          <span class="chip">Agua</span>
+          <span class="chip">Baños</span>
+          <span class="chip">Sombra</span>
+          <span class="chip">Zona para mochilas</span>
+        </div>
+        <a class="boton boton-verde" href="https://wa.me/?text=Estamos%20en%20la%20Plaza%20Camacho%2C%20sector%3A%20">Compartir sector con mi grupo</a>
+        <a class="enlace" href="https://maps.google.com/?q=Plaza+Camacho+La+Paz">Cómo llegar · abrir en Google Maps ↗</a>
+      </aside>
     </section>
   </main>
 

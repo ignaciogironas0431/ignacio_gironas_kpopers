@@ -34,26 +34,55 @@
   <main>
     <!-- ENCABEZADO -->
     <section class="pagina-encabezado">
-      <a class="volver" href="../index.html">← Inicio</a>
       <span class="etiqueta etiqueta-ahora">Hoy · Sáb 5 dic</span>
-      <h1>En vivo hoy</h1>
-      <p>Aniversario TXT en la Plaza Camacho. Mira qué está pasando y qué sigue.</p>
-      <div class="botones">
-        <a class="boton boton-magenta" href="mapa.html">Ver mapa de la plaza</a>
-        <a class="boton boton-borde" href="evento.html">Ficha del evento</a>
-      </div>
+      <h1>Hoy en la plaza</h1>
+      <p>Aniversario TXT · Plaza Camacho. Mira qué está pasando y qué sigue.</p>
+      <p class="aviso">Horario publicado por el organizador. Si algo cambia, se avisa por WhatsApp.</p>
     </section>
 
-    <!-- CRONOGRAMA DEL DÍA: "ahora" se resalta -->
-    <section>
-      <h2>Cronograma del día</h2>
+    <!-- CRONOGRAMA A LA IZQUIERDA, MAPA CHICO A LA DERECHA -->
+    <section class="con-aside-derecha">
       <ul class="horario">
-        <li class="pasado"><strong>16:30</strong> Apertura y bienvenida · Sectores de abajo</li>
-        <li class="pasado"><strong>17:00</strong> Show de covers · Sectores de abajo</li>
-        <li class="ahora"><strong>18:00</strong> Rifa y juegos · Sectores de abajo <span class="etiqueta etiqueta-ahora">Ahora</span></li>
-        <li><strong>19:00</strong> RPD temático de TXT · Sectores de abajo <span class="etiqueta">Sigue</span></li>
-        <li><strong>20:00</strong> Proyección y cierre · Sectores de arriba</li>
+        <li class="pasado"><strong>16:30</strong><div><b>Apertura y bienvenida</b><small>Sectores de abajo</small></div><span class="etiqueta">Terminó</span></li>
+        <li class="pasado"><strong>17:00</strong><div><b>Show de covers</b><small>Sectores de abajo</small></div><span class="etiqueta">Terminó</span></li>
+        <li class="ahora"><strong>18:00</strong><div><b>Rifa y juegos</b><small>Sectores de abajo</small></div><span class="etiqueta etiqueta-ahora">Ahora</span></li>
+        <li><strong>19:00</strong><div><b>RPD temático de TXT</b><small>Sectores de abajo</small></div><span class="etiqueta">Sigue</span></li>
+        <li><strong>20:00</strong><div><b>Proyección y cierre</b><small>Sectores de arriba</small></div><span class="etiqueta">Después</span></li>
       </ul>
+
+      <aside class="caja">
+        <h2 class="subtitulo">¿Dónde es?</h2>
+        <div class="mapa mapa-mini">
+          <div class="calle">Av. Camacho</div>
+          <div class="mapa-centro">
+            <div class="calle calle-lado">Bueno</div>
+            <div class="plaza">
+              <a class="zona sector-a" href="mapa.html#arriba">Sector A</a>
+              <a class="zona sector-b" href="mapa.html#arriba">Sector B</a>
+              <p class="plaza-nombre">Plaza Camacho</p>
+              <div class="edificio comercial">Centro comercial</div>
+              <a class="zona sector-c" href="mapa.html#arriba">Sector C</a>
+              <a class="zona sector-d" href="mapa.html#arriba">Sector D</a>
+              <div class="edificio mercado">Mercado Camacho</div>
+            </div>
+            <div class="gradas gradas-lado"></div>
+          </div>
+          <div class="paseo">
+            <a class="zona zona-pasillo" href="mapa.html#abajo">Sector E</a>
+            <div class="gradas"></div>
+            <a class="zona zona-pasillo" href="mapa.html#abajo">Sector F</a>
+            <div class="gradas"></div>
+            <a class="zona zona-pasillo" href="mapa.html#abajo">Sector G</a>
+          </div>
+          <div class="calle">P.º Núñez del Prado</div>
+          <div class="leyenda">
+            <span><i class="muestra muestra-zona"></i> Zonas de eventos</span>
+            <span><i class="muestra gradas"></i> Gradas</span>
+          </div>
+        </div>
+        <a class="boton boton-borde" href="mapa.html">Ver mapa de la plaza</a>
+        <a class="boton boton-verde" href="https://wa.me/?text=Cambio%20en%20el%20Aniversario%20TXT%3A%20">Avisar un cambio a mi grupo</a>
+      </aside>
     </section>
 
     <!-- ATAJO AL RPD -->

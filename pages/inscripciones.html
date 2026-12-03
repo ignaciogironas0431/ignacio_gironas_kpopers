@@ -32,31 +32,33 @@
   </header>
 
   <main>
-    <!-- ENCABEZADO -->
-    <section class="pagina-encabezado">
-      <a class="volver" href="../index.html">← Inicio</a>
-      <div class="cartel cartel-grande cartel-show">
-        <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <b>COVERS</b>
+    <!-- ENCABEZADO + FILTROS -->
+    <section class="pagina-encabezado encabezado-fila">
+      <div>
+        <h1>Inscripciones</h1>
+        <p>Inscribe a tu elenco en shows de covers y concursos de la plaza.</p>
       </div>
-      <h1>Inscripciones</h1>
-      <p>Convocatorias abiertas para inscribir a tu elenco. La ficha se envía al organizador por WhatsApp.</p>
+      <div class="filtros" data-filtro="tipo">
+        <button class="filtro activo" data-valor="todos">Todas</button>
+        <button class="filtro" data-valor="show">Shows de covers</button>
+        <button class="filtro" data-valor="concurso">Concursos</button>
+      </div>
     </section>
 
-    <!-- LISTA: el JavaScript pone aquí las convocatorias del JSON -->
     <section>
-      <h2>Convocatorias abiertas</h2>
+      <p class="aviso">Sin cuentas: tu ficha se envía directo al organizador por WhatsApp.</p>
+      <!-- El JavaScript pone aquí las convocatorias del JSON -->
       <div class="tarjetas lista-convocatorias"></div>
     </section>
 
     <!-- PASOS -->
     <section class="texto">
-      <h2>Cómo inscribirte</h2>
+      <h2 class="subtitulo">Cómo inscribirte</h2>
       <ol class="pasos">
-        <li>Elige una convocatoria y revisa sus requisitos.</li>
-        <li>Llena la ficha con los datos de tu elenco.</li>
-        <li>Se abre WhatsApp con el mensaje listo: solo envíalo.</li>
-        <li>Manda tu pista como documento en el mismo chat.</li>
+        <li><span class="numero">1</span> Elige una convocatoria y revisa sus requisitos.</li>
+        <li><span class="numero">2</span> Llena la ficha con los datos de tu elenco.</li>
+        <li><span class="numero">3</span> Se abre WhatsApp con el mensaje listo: solo envíalo.</li>
+        <li><span class="numero">4</span> Manda tu pista como documento en el mismo chat.</li>
       </ol>
     </section>
   </main>
@@ -79,6 +81,7 @@
 
   <!-- JavaScript de esta página -->
   <script src="../assets/js/convocatorias.js"></script>
+  <script src="../assets/js/filtros.js"></script>
 
 </body>
 </html>

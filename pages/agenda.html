@@ -32,84 +32,127 @@
   </header>
 
   <main>
-    <!-- ENCABEZADO -->
-    <section class="pagina-encabezado">
-      <a class="volver" href="../index.html">← Inicio</a>
-      <h1>Cartelera</h1>
-      <p>Todos los eventos de la comunidad K-pop en la Plaza Camacho, en un solo lugar.</p>
-    </section>
-
-    <!-- ESTA SEMANA -->
-    <section>
-      <h2>Esta semana</h2>
-      <div class="tarjetas">
-        <article class="tarjeta">
-          <div class="cartel cartel-rpd">
-            <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-            <b>RPD</b>
-          </div>
-          <span class="etiqueta">RPD abierto</span>
-          <h3>RPD abierto de la plaza</h3>
-          <p>Vie 4 dic · 16:30 · Sectores de abajo</p>
-          <a href="rpd.html">Ver repertorio</a>
-        </article>
-        <article class="tarjeta">
-          <div class="cartel cartel-aniversario">
-            <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-            <b>TXT</b>
-          </div>
-          <span class="etiqueta">Aniversario</span>
-          <h3>Aniversario TXT</h3>
-          <p>Sáb 5 dic · 16:30 · Sectores de abajo</p>
-          <a href="evento.html">Ver ficha</a>
-        </article>
-        <article class="tarjeta">
-          <div class="cartel cartel-trueque">
-            <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-            <b>TRUEQUE</b>
-          </div>
-          <span class="etiqueta">Trueque</span>
-          <h3>Feria de trueque</h3>
-          <p>Dom 6 dic · 16:30 · Sectores de abajo</p>
-          <a href="evento.html">Ver ficha</a>
-        </article>
+    <!-- ENCABEZADO + SELECTOR DE MES -->
+    <section class="pagina-encabezado encabezado-fila">
+      <div>
+        <h1>Cartelera</h1>
+        <p>Todos los eventos de la comunidad K-pop en la Plaza Camacho, en un solo lugar.</p>
+      </div>
+      <div class="semana">
+        <button>‹</button>
+        <span>Diciembre 2026</span>
+        <button>›</button>
       </div>
     </section>
 
-    <!-- PRÓXIMAS SEMANAS -->
-    <section>
-      <h2>Próximas semanas</h2>
-      <div class="tarjetas">
-        <article class="tarjeta">
-          <div class="cartel cartel-show">
-            <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-            <b>COVERS</b>
+    <!-- FILTROS A LA IZQUIERDA, EVENTOS POR DÍA A LA DERECHA -->
+    <section class="con-aside">
+      <aside class="caja">
+        <p class="legend">Día</p>
+        <div class="filtros" data-filtro="dia">
+          <button class="filtro activo" data-valor="todos">Toda la semana</button>
+          <button class="filtro" data-valor="viernes">Viernes</button>
+          <button class="filtro" data-valor="sabado">Sábado</button>
+          <button class="filtro" data-valor="domingo">Domingo</button>
+        </div>
+        <p class="legend">Tipo de actividad</p>
+        <div class="filtros" data-filtro="tipo">
+          <button class="filtro activo" data-valor="todos">Todos</button>
+          <button class="filtro" data-valor="rpd">RPD</button>
+          <button class="filtro" data-valor="aniversario">Aniversario</button>
+          <button class="filtro" data-valor="trueque">Trueque</button>
+          <button class="filtro" data-valor="proyeccion">Proyección</button>
+          <button class="filtro" data-valor="show">Show de covers</button>
+        </div>
+        <p class="aviso">¿Viste un afiche con QR? Te trae directo aquí.</p>
+      </aside>
+
+      <div class="dias">
+        <div class="dia filtrable" data-dia="viernes">
+          <h2 class="subtitulo">Viernes 4 dic</h2>
+          <div class="tarjetas">
+            <article class="tarjeta filtrable" data-tipo="rpd">
+              <div class="cartel cartel-rpd">
+                <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <b>RPD</b>
+              </div>
+              <span class="etiqueta">RPD abierto</span>
+              <h3>RPD abierto de la plaza</h3>
+              <p>16:30 · Sectores de abajo</p>
+              <a href="rpd.html">Ver repertorio</a>
+            </article>
           </div>
-          <span class="etiqueta">Show de covers</span>
-          <h3>Noche de girl groups</h3>
-          <p>Vie 11 dic · 16:30 · Sectores de abajo</p>
-          <a href="formulario.html?id=noche-girl-groups">Inscribir a mi elenco</a>
-        </article>
-        <article class="tarjeta">
-          <div class="cartel cartel-proyeccion">
-            <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-            <b>CINE</b>
+        </div>
+        <div class="dia filtrable" data-dia="sabado">
+          <h2 class="subtitulo">Sábado 5 dic</h2>
+          <div class="tarjetas">
+            <article class="tarjeta filtrable" data-tipo="aniversario">
+              <div class="cartel cartel-aniversario">
+                <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <b>TXT</b>
+              </div>
+              <span class="etiqueta">Aniversario</span>
+              <h3>Aniversario TXT</h3>
+              <p>16:30 · Sectores de abajo</p>
+              <a href="evento.html">Ver ficha</a>
+            </article>
           </div>
-          <span class="etiqueta">Proyección</span>
-          <h3>Proyección nocturna</h3>
-          <p>Vie 11 dic · 20:00 · Sectores de arriba</p>
-          <a href="evento.html">Ver ficha</a>
-        </article>
-        <article class="tarjeta">
-          <div class="cartel cartel-concurso">
-            <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-            <b>K-NAVIDAD</b>
+        </div>
+        <div class="dia filtrable" data-dia="domingo">
+          <h2 class="subtitulo">Domingo 6 dic</h2>
+          <div class="tarjetas">
+            <article class="tarjeta filtrable" data-tipo="trueque">
+              <div class="cartel cartel-trueque">
+                <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <b>TRUEQUE</b>
+              </div>
+              <span class="etiqueta">Trueque</span>
+              <h3>Feria de trueque</h3>
+              <p>16:30 · Sectores de abajo</p>
+              <a href="evento.html">Ver ficha</a>
+            </article>
           </div>
-          <span class="etiqueta">Concurso</span>
-          <h3>Concurso K-Navidad</h3>
-          <p>Sáb 19 dic · 16:30 · Sectores de arriba (feria de Navidad)</p>
-          <a href="formulario.html?id=k-navidad">Inscribir a mi elenco</a>
-        </article>
+        </div>
+        <div class="dia filtrable" data-dia="viernes">
+          <h2 class="subtitulo">Viernes 11 dic</h2>
+          <div class="tarjetas">
+            <article class="tarjeta filtrable" data-tipo="show">
+              <div class="cartel cartel-show">
+                <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <b>COVERS</b>
+              </div>
+              <span class="etiqueta">Show de covers</span>
+              <h3>Noche de girl groups</h3>
+              <p>16:30 · Sectores de abajo</p>
+              <a href="formulario.html?id=noche-girl-groups">Inscribir a mi elenco</a>
+            </article>
+            <article class="tarjeta filtrable" data-tipo="proyeccion">
+              <div class="cartel cartel-proyeccion">
+                <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <b>CINE</b>
+              </div>
+              <span class="etiqueta">Proyección</span>
+              <h3>Proyección nocturna</h3>
+              <p>20:00 · Sectores de arriba</p>
+              <a href="evento.html">Ver ficha</a>
+            </article>
+          </div>
+        </div>
+        <div class="dia filtrable" data-dia="sabado">
+          <h2 class="subtitulo">Sábado 19 dic</h2>
+          <div class="tarjetas">
+            <article class="tarjeta filtrable" data-tipo="concurso">
+              <div class="cartel cartel-concurso">
+                <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <b>K-NAVIDAD</b>
+              </div>
+              <span class="etiqueta">Concurso</span>
+              <h3>Concurso K-Navidad</h3>
+              <p>16:30 · Sectores de arriba</p>
+              <a href="formulario.html?id=k-navidad">Inscribir a mi elenco</a>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -138,6 +181,9 @@
       <a href="#">Volver arriba</a>
     </div>
   </footer>
+
+  <!-- JavaScript de esta página -->
+  <script src="../assets/js/filtros.js"></script>
 
 </body>
 </html>

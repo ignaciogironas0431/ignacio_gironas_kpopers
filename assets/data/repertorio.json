@@ -1,6 +1,7 @@
 {
   "categorias": [
     {
+      "id": "4ta",
       "nombre": "4ta generación",
       "canciones": [
         {
@@ -11,7 +12,27 @@
           "inicio": "0:42",
           "duracion": "1:05",
           "nota": "Entra directo en el coro, sin intro.",
-          "video": "Knf7c9uRXzk"
+          "video": "Knf7c9uRXzk",
+          "cartel": "rpd",
+          "palabra": "ILLIT",
+          "conteo": [
+            [
+              "1 – 8",
+              "Entrada al centro"
+            ],
+            [
+              "9 – 16",
+              "Paso del coro"
+            ],
+            [
+              "17 – 24",
+              "Giro y pose"
+            ],
+            [
+              "25 – 32",
+              "Cierre y salida"
+            ]
+          ]
         },
         {
           "id": "supernova",
@@ -21,7 +42,27 @@
           "inicio": "0:50",
           "duracion": "1:20",
           "nota": "El dance break va completo.",
-          "video": "een6R_ThvDA"
+          "video": "een6R_ThvDA",
+          "cartel": "show",
+          "palabra": "AESPA",
+          "conteo": [
+            [
+              "1 – 8",
+              "Entrada al centro"
+            ],
+            [
+              "9 – 16",
+              "Paso del coro"
+            ],
+            [
+              "17 – 24",
+              "Giro y pose"
+            ],
+            [
+              "25 – 32",
+              "Cierre y salida"
+            ]
+          ]
         },
         {
           "id": "chk-chk-boom",
@@ -31,11 +72,32 @@
           "inicio": "0:38",
           "duracion": "1:00",
           "nota": "Termina después del segundo coro.",
-          "video": "LvDuA0i3V-8"
+          "video": "LvDuA0i3V-8",
+          "cartel": "aniversario",
+          "palabra": "SKZ",
+          "conteo": [
+            [
+              "1 – 8",
+              "Entrada al centro"
+            ],
+            [
+              "9 – 16",
+              "Paso del coro"
+            ],
+            [
+              "17 – 24",
+              "Giro y pose"
+            ],
+            [
+              "25 – 32",
+              "Cierre y salida"
+            ]
+          ]
         }
       ]
     },
     {
+      "id": "3ra",
       "nombre": "3ra generación",
       "canciones": [
         {
@@ -46,7 +108,27 @@
           "inicio": "0:45",
           "duracion": "1:00",
           "nota": "Suena desde el pre-coro.",
-          "video": "GOkUsMA3x6s"
+          "video": "GOkUsMA3x6s",
+          "cartel": "guia",
+          "palabra": "TWICE",
+          "conteo": [
+            [
+              "1 – 8",
+              "Entrada al centro"
+            ],
+            [
+              "9 – 16",
+              "Paso del coro"
+            ],
+            [
+              "17 – 24",
+              "Giro y pose"
+            ],
+            [
+              "25 – 32",
+              "Cierre y salida"
+            ]
+          ]
         },
         {
           "id": "love-shot",
@@ -56,7 +138,27 @@
           "inicio": "0:55",
           "duracion": "1:00",
           "nota": "Solo la parte del coro.",
-          "video": "ZY8_g1op6u4"
+          "video": "ZY8_g1op6u4",
+          "cartel": "proyeccion",
+          "palabra": "EXO",
+          "conteo": [
+            [
+              "1 – 8",
+              "Entrada al centro"
+            ],
+            [
+              "9 – 16",
+              "Paso del coro"
+            ],
+            [
+              "17 – 24",
+              "Giro y pose"
+            ],
+            [
+              "25 – 32",
+              "Cierre y salida"
+            ]
+          ]
         }
       ]
     }

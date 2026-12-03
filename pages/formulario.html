@@ -32,38 +32,62 @@
   </header>
 
   <main>
-    <section>
+    <section class="pagina-encabezado">
       <a class="volver" href="inscripciones.html">← Convocatorias</a>
-
+      <p class="paso">Paso 1 de 2 · Datos del elenco</p>
       <!-- Mensaje mientras carga o si algo falla -->
       <p id="estado">Cargando convocatoria…</p>
+    </section>
+
+    <!-- FORMULARIO A LA IZQUIERDA, RESUMEN A LA DERECHA -->
+    <section class="con-aside-derecha" id="inscripcion" hidden>
+      <!-- Al enviar, se abre WhatsApp con el mensaje listo -->
+      <form class="formulario" id="formulario">
+        <h1>Inscribe a tu elenco</h1>
+        <div class="campos">
+          <label class="campo">Nombre del elenco
+            <input type="text" name="elenco" placeholder="Ej. Reverance" required>
+          </label>
+          <label class="campo">Número de integrantes
+            <input type="number" name="integrantes" min="1" placeholder="Ej. 5" required>
+          </label>
+          <label class="campo">Categoría
+            <select name="categoria">
+              <option>Grupo</option>
+              <option>Dúo</option>
+              <option>Solista</option>
+            </select>
+          </label>
+          <label class="campo">Canción que van a bailar
+            <input type="text" name="cancion" placeholder="Ej. Sugar Rush Ride · TXT" required>
+          </label>
+          <label class="campo">Duración de la pista
+            <input type="text" name="duracion" placeholder="mm:ss">
+          </label>
+          <label class="campo">Tu nombre (representante)
+            <input type="text" name="representante" placeholder="Ej. Cami Ramos" required>
+          </label>
+        </div>
+        <p class="aviso">La pista no se sube aquí: después la mandas por WhatsApp como documento para que no pierda calidad.</p>
+        <button class="boton boton-verde" type="submit">Enviar ficha por WhatsApp</button>
+      </form>
 
       <!-- RESUMEN: el JavaScript lo llena con la convocatoria elegida -->
-      <article class="ficha" id="resumen" hidden>
+      <aside class="caja" id="resumen">
+        <div class="cartel" id="cartel"><div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><b id="palabra"></b></div>
         <span class="etiqueta">Te estás inscribiendo en</span>
-        <h1 id="evento"></h1>
+        <h2 class="subtitulo" id="evento"></h2>
         <p id="fecha"></p>
-        <p id="cierre"></p>
+        <p class="destacado" id="cierre"></p>
+        <p class="legend">Requisitos</p>
         <p id="requisitos"></p>
-      </article>
-
-      <!-- FORMULARIO: al enviar, se abre WhatsApp con el mensaje listo -->
-      <form class="formulario" id="formulario" hidden>
-        <label>Nombre del elenco
-          <input type="text" name="elenco" required>
-        </label>
-        <label>Tu nombre (representante)
-          <input type="text" name="representante" required>
-        </label>
-        <label>Número de integrantes
-          <input type="number" name="integrantes" min="1" required>
-        </label>
-        <label>Canción que van a bailar
-          <input type="text" name="cancion" required>
-        </label>
-        <p class="aviso">La pista no se sube aquí: la mandas después por WhatsApp como documento.</p>
-        <button class="boton boton-verde" type="submit">Enviar por WhatsApp</button>
-      </form>
+        <p class="legend">Qué pasa después</p>
+        <ol class="pasos">
+          <li><span class="numero">1</span> Se abre WhatsApp con tu ficha escrita.</li>
+          <li><span class="numero">2</span> Envías la pista como documento.</li>
+          <li><span class="numero">3</span> El organizador te confirma.</li>
+        </ol>
+      </aside>
     </section>
   </main>
 

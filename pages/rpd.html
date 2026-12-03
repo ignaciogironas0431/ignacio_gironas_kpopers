@@ -32,21 +32,35 @@
   </header>
 
   <main>
-    <!-- ENCABEZADO -->
-    <section class="pagina-encabezado">
-      <a class="volver" href="../index.html">← Inicio</a>
-      <div class="cartel cartel-grande cartel-rpd">
-        <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <b>RPD</b>
+    <!-- ENCABEZADO + BOTÓN COMPARTIR -->
+    <section class="pagina-encabezado encabezado-fila">
+      <div>
+        <a class="volver" href="agenda.html">← Cartelera · Vie 4 dic</a>
+        <h1>Repertorio del RPD</h1>
+        <p>Vie 4 dic · 16:30 · Sectores de abajo · 5 canciones</p>
       </div>
-      <span class="etiqueta">Vie 4 dic · 16:30 · Sectores de abajo</span>
-      <h1>Repertorio del RPD</h1>
-      <p>Las canciones que pueden sonar en el próximo RPD. El orden sigue siendo sorpresa.</p>
+      <a class="boton boton-verde" href="https://wa.me/?text=Repertorio%20del%20RPD%20del%20Vie%204%20dic%3A%20">Compartir repertorio por WhatsApp</a>
     </section>
 
-    <!-- LISTA: el JavaScript pone aquí las canciones del JSON -->
     <section>
-      <h2>Canciones</h2>
+      <p class="aviso">El orden es sorpresa: estas son las canciones que pueden sonar.</p>
+    </section>
+
+    <!-- BUSCADOR Y FILTROS A LA IZQUIERDA, CANCIONES A LA DERECHA -->
+    <section class="con-aside">
+      <aside class="caja">
+        <label class="campo">Buscar
+          <input class="buscador" type="search" placeholder="Canción o grupo">
+        </label>
+        <p class="legend">Generación</p>
+        <div class="filtros" data-filtro="generacion">
+          <button class="filtro activo" data-valor="todos">Todas</button>
+          <button class="filtro" data-valor="4ta">4ta generación</button>
+          <button class="filtro" data-valor="3ra">3ra generación</button>
+        </div>
+      </aside>
+
+      <!-- El JavaScript pone aquí las canciones del JSON -->
       <div class="tarjetas lista-repertorio"></div>
     </section>
 
@@ -78,6 +92,7 @@
 
   <!-- JavaScript de esta página -->
   <script src="../assets/js/repertorio.js"></script>
+  <script src="../assets/js/filtros.js"></script>
 
 </body>
 </html>

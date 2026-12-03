@@ -1,6 +1,7 @@
 /* =========================================================
    REPERTORIO DEL RPD (pages/rpd.html)
    Lee repertorio.json y muestra una tarjeta por canción.
+   Los filtros y el buscador están en filtros.js.
    ========================================================= */
 
 
@@ -18,11 +19,16 @@ async function cargarRepertorio() {
   for (const categoria of datos.categorias) {
     for (const cancion of categoria.canciones) {
       const card = document.createElement("article");
-      card.className = "tarjeta";
+      card.className = "tarjeta filtrable";
+      card.dataset.generacion = categoria.id;   // para el filtro: "4ta" o "3ra"
       card.innerHTML = `
-        <span class="etiqueta">${categoria.nombre}</span>
+        <a class="cartel cartel-${cancion.cartel}" href="cancion.html?id=${cancion.id}">
+          <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <b>${cancion.palabra}</b>
+        </a>
         <h3>${cancion.titulo}</h3>
-        <p>${cancion.grupo} · ${cancion.parte} · ${cancion.duracion}</p>
+        <p>${cancion.grupo} · ${categoria.nombre} · ${cancion.duracion}</p>
+        <span class="etiqueta">${cancion.parte}</span>
         <a href="cancion.html?id=${cancion.id}">Ver canción</a>
       `;
       lista.append(card);

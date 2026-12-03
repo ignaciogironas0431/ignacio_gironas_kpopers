@@ -1,6 +1,7 @@
 {
   "categorias": [
     {
+      "id": "show",
       "nombre": "Shows de covers",
       "convocatorias": [
         {
@@ -11,7 +12,10 @@
           "cierre": "Mar 1 dic",
           "cupos": 12,
           "requisitos": "Mínimo 3 integrantes. Canción de TXT. Máximo 4 minutos.",
-          "whatsapp": "59170000000"
+          "whatsapp": "59170000000",
+          "cartel": "aniversario",
+          "palabra": "TXT",
+          "ocupados": 8
         },
         {
           "id": "noche-girl-groups",
@@ -21,11 +25,15 @@
           "cierre": "Lun 7 dic",
           "cupos": 10,
           "requisitos": "Cualquier girl group. Máximo 3 minutos 30 segundos.",
-          "whatsapp": "59170000000"
+          "whatsapp": "59170000000",
+          "cartel": "show",
+          "palabra": "COVERS",
+          "ocupados": 3
         }
       ]
     },
     {
+      "id": "concurso",
       "nombre": "Concursos",
       "convocatorias": [
         {
@@ -36,7 +44,10 @@
           "cierre": "Sáb 12 dic",
           "cupos": 8,
           "requisitos": "Elenco de 2 o más. Vestuario temático de Navidad.",
-          "whatsapp": "59171111111"
+          "whatsapp": "59171111111",
+          "cartel": "concurso",
+          "palabra": "K-NAVIDAD",
+          "ocupados": 2
         }
       ]
     }

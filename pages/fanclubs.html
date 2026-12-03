@@ -32,15 +32,23 @@
   </header>
 
   <main>
-    <!-- ENCABEZADO -->
-    <section class="pagina-encabezado">
-      <a class="volver" href="../index.html">← Inicio</a>
-      <div class="cartel cartel-grande cartel-fanclubs">
-        <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <b>FANCLUBS</b>
+    <!-- ENCABEZADO + BUSCADOR -->
+    <section class="pagina-encabezado encabezado-fila">
+      <div>
+        <h1>Fanclubs</h1>
+        <p>Los eventos se organizan en los grupos de WhatsApp de cada fanclub. Aquí los encuentras.</p>
       </div>
-      <h1>Fanclubs</h1>
-      <p>Los eventos se organizan en los grupos de WhatsApp de cada fanclub. Aquí los encuentras.</p>
+      <label class="campo">Buscar
+        <input class="buscador" type="search" placeholder="Buscar fanclub o grupo">
+      </label>
+    </section>
+
+    <section>
+      <div class="filtros" data-filtro="tipo">
+        <button class="filtro activo" data-valor="todos">Todos</button>
+        <button class="filtro" data-valor="boy">Boy groups</button>
+        <button class="filtro" data-valor="girl">Girl groups</button>
+      </div>
     </section>
 
     <!-- GRUPO GENERAL -->
@@ -54,38 +62,79 @@
 
     <!-- FANCLUBS -->
     <section>
-      <h2>Por grupo</h2>
-      <div class="tarjetas">
-        <article class="tarjeta">
-          <span class="etiqueta">TXT</span>
-          <h3>MOA La Paz</h3>
-          <p>Aniversarios, cupsleeves y proyecciones.</p>
-          <a class="boton boton-verde" href="#">Unirme al grupo</a>
+      <h2 class="subtitulo">Por grupo</h2>
+      <div class="tarjetas fanclubs">
+        <article class="tarjeta fanclub filtrable" data-tipo="boy">
+          <div class="fanclub-top">
+            <span class="logo-fanclub">MOA</span>
+            <div>
+              <h3>MOA La Paz</h3>
+              <p>TXT · aniversarios, cupsleeves y proyecciones</p>
+            </div>
+          </div>
+          <p class="destacado">Próximo evento: Sáb 5 dic · Aniversario TXT</p>
+          <a class="boton boton-verde" href="#">Unirme al grupo de WhatsApp</a>
+          <div class="redes">
+            <a href="#">Instagram ↗</a>
+            <a href="#">TikTok ↗</a>
+            <a href="contacto.html">Escribir al organizador</a>
+          </div>
         </article>
-        <article class="tarjeta">
-          <span class="etiqueta">Stray Kids</span>
-          <h3>STAY La Paz</h3>
-          <p>RPD y encuentros de fans.</p>
-          <a class="boton boton-verde" href="#">Unirme al grupo</a>
+        <article class="tarjeta fanclub filtrable" data-tipo="boy">
+          <div class="fanclub-top">
+            <span class="logo-fanclub">SKZ</span>
+            <div>
+              <h3>STAY La Paz</h3>
+              <p>Stray Kids · RPD y encuentros de fans</p>
+            </div>
+          </div>
+          <p class="destacado">Próximo evento: Vie 4 dic · RPD abierto</p>
+          <a class="boton boton-verde" href="#">Unirme al grupo de WhatsApp</a>
+          <div class="redes">
+            <a href="#">Instagram ↗</a>
+            <a href="#">TikTok ↗</a>
+            <a href="contacto.html">Escribir al organizador</a>
+          </div>
         </article>
-        <article class="tarjeta">
-          <span class="etiqueta">TWICE</span>
-          <h3>ONCE La Paz</h3>
-          <p>Shows de covers y trueque de photocards.</p>
-          <a class="boton boton-verde" href="#">Unirme al grupo</a>
+        <article class="tarjeta fanclub filtrable" data-tipo="girl">
+          <div class="fanclub-top">
+            <span class="logo-fanclub">ONCE</span>
+            <div>
+              <h3>ONCE La Paz</h3>
+              <p>TWICE · shows de covers y trueque</p>
+            </div>
+          </div>
+          <p class="destacado">Próximo evento: Dom 6 dic · Feria de trueque</p>
+          <a class="boton boton-verde" href="#">Unirme al grupo de WhatsApp</a>
+          <div class="redes">
+            <a href="#">Instagram ↗</a>
+            <a href="#">TikTok ↗</a>
+            <a href="contacto.html">Escribir al organizador</a>
+          </div>
         </article>
-        <article class="tarjeta">
-          <span class="etiqueta">aespa</span>
-          <h3>MY La Paz</h3>
-          <p>Proyecciones y concursos de baile.</p>
-          <a class="boton boton-verde" href="#">Unirme al grupo</a>
+        <article class="tarjeta fanclub filtrable" data-tipo="girl">
+          <div class="fanclub-top">
+            <span class="logo-fanclub">MY</span>
+            <div>
+              <h3>MY La Paz</h3>
+              <p>aespa · proyecciones y concursos de baile</p>
+            </div>
+          </div>
+          <p class="destacado">Próximo evento: Vie 11 dic · Proyección nocturna</p>
+          <a class="boton boton-verde" href="#">Unirme al grupo de WhatsApp</a>
+          <div class="redes">
+            <a href="#">Instagram ↗</a>
+            <a href="#">TikTok ↗</a>
+            <a href="contacto.html">Escribir al organizador</a>
+          </div>
         </article>
       </div>
     </section>
 
     <!-- SUMAR UN FANCLUB -->
     <section class="texto">
-      <p>¿Tu fanclub no está? <a href="contacto.html">Escríbenos</a> y lo agregamos.</p>
+      <p>¿Tu fanclub no está? Escríbenos y lo agregamos.</p>
+      <a href="contacto.html">Ir a contacto →</a>
     </section>
   </main>
 
@@ -104,6 +153,9 @@
       <a href="#">Volver arriba</a>
     </div>
   </footer>
+
+  <!-- JavaScript de esta página -->
+  <script src="../assets/js/filtros.js"></script>
 
 </body>
 </html>

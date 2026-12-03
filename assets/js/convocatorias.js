@@ -1,6 +1,7 @@
 /* =========================================================
    CONVOCATORIAS (pages/inscripciones.html)
    Lee convocatorias.json y muestra una tarjeta por convocatoria.
+   Los filtros están en filtros.js.
    ========================================================= */
 
 
@@ -16,15 +17,29 @@ async function cargarConvocatorias() {
 
   /* ===== 3. ARMAR LAS TARJETAS ===== */
   for (const categoria of datos.categorias) {
-    for (const convocatoria of categoria.convocatorias) {
+    for (const c of categoria.convocatorias) {
+      // Porcentaje de cupos ocupados para la barra (ej: 8 de 12 = 67%)
+      const porcentaje = Math.round(c.ocupados / c.cupos * 100);
+
       const card = document.createElement("article");
-      card.className = "tarjeta";
+      card.className = "tarjeta convocatoria filtrable";
+      card.dataset.tipo = categoria.id;   // para el filtro: "show" o "concurso"
       card.innerHTML = `
-        <span class="etiqueta">${categoria.nombre}</span>
-        <h3>${convocatoria.evento}</h3>
-        <p>${convocatoria.fecha} · ${convocatoria.lugar}</p>
-        <p>${convocatoria.cupos} cupos · Cierra el ${convocatoria.cierre}</p>
-        <a class="boton boton-magenta" href="formulario.html?id=${convocatoria.id}">Inscribir a mi elenco</a>
+        <div class="cartel cartel-${c.cartel}">
+          <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <b>${c.palabra}</b>
+        </div>
+        <div class="info">
+          <span class="etiqueta">${categoria.nombre}</span>
+          <h3>${c.evento}</h3>
+          <p>${c.fecha} · ${c.lugar}</p>
+          <p class="destacado">Cierra el ${c.cierre}</p>
+        </div>
+        <div class="cupos">
+          <p>Cupos: ${c.ocupados} de ${c.cupos} elencos</p>
+          <div class="barra"><span style="width: ${porcentaje}%"></span></div>
+        </div>
+        <a class="boton boton-magenta" href="formulario.html?id=${c.id}">Inscribir a mi elenco</a>
       `;
       lista.append(card);
     }
