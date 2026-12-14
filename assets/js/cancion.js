@@ -1,6 +1,9 @@
 /* =========================================================
    FICHA DE CANCIÓN (pages/cancion.html?id=...)
    Busca la canción elegida en repertorio.json y llena la ficha.
+   Hay dos tipos de canciones en el JSON:
+   - Completas: tienen short de tutorial ("video"), datos y conteo.
+   - Simples: solo tienen el momento en un video de RPD ("rpd").
    ========================================================= */
 
 
@@ -20,11 +23,11 @@ async function cargarCancion() {
   const respuesta = await fetch("../assets/data/repertorio.json");
   const datos = await respuesta.json();
 
-  // Una sola lista con todas las canciones (y su generación)
+  // Una sola lista con todas las canciones (y su tipo de grupo)
   const todas = [];
   for (const categoria of datos.categorias) {
     for (const cancion of categoria.canciones) {
-      cancion.generacion = categoria.nombre;
+      cancion.categoria = categoria.nombre;
       todas.push(cancion);
     }
   }
@@ -38,37 +41,69 @@ async function cargarCancion() {
   const cancion = todas[posicion];
 
 
-  /* ===== 4. LLENAR LA FICHA ===== */
-  document.querySelector("#categoria").textContent = cancion.generacion;
+  /* ===== 4. DATOS QUE TIENEN TODAS ===== */
+  document.querySelector("#categoria").textContent = cancion.categoria;
   document.querySelector("#titulo").textContent = cancion.titulo;
   document.querySelector("#grupo").textContent = cancion.grupo;
-  document.querySelector("#parte").textContent = cancion.parte;
-  document.querySelector("#inicio").textContent = cancion.inicio;
-  document.querySelector("#duracion").textContent = cancion.duracion;
-  document.querySelector("#nota").textContent = cancion.nota;
-
-  // El short: en el JSON solo va el código (lo que va después de "shorts/")
-  document.querySelector("#video").src = "https://www.youtube.com/embed/" + cancion.video;
-  document.querySelector("#coreografia").href = "https://youtube.com/shorts/" + cancion.video;
   document.querySelector("#compartir").href = "https://wa.me/?text=" + encodeURIComponent("Repasemos " + cancion.titulo + " de " + cancion.grupo + " para el RPD");
 
-  // Ficha de conteo: una fila por cada bloque de 8 tiempos
-  for (const fila of cancion.conteo) {
-    const tr = document.createElement("tr");
-    tr.innerHTML = `<td>${fila[0]}</td><td>${fila[1]}</td>`;
-    document.querySelector("#conteo").append(tr);
+
+  /* ===== 5. EL VIDEO ===== */
+  const video = document.querySelector("#video");
+  const coreografia = document.querySelector("#coreografia");
+
+  if (cancion.video) {
+    // Canción completa: short vertical de tutorial
+    video.src = "https://www.youtube.com/embed/" + cancion.video;
+    coreografia.href = "https://youtube.com/shorts/" + cancion.video;
+  } else {
+    // Canción simple: el video del RPD empieza justo en esa canción
+    video.src = "https://www.youtube.com/embed/" + cancion.rpd.video + "?start=" + cancion.rpd.segundo;
+    coreografia.href = "https://www.youtube.com/watch?v=" + cancion.rpd.video + "&t=" + cancion.rpd.segundo + "s";
+    coreografia.textContent = "Ver en el video del RPD ↗";
+    ficha.classList.add("ficha-ancha");   // video horizontal
   }
 
-  // Canción anterior y siguiente (si llega al final, vuelve al inicio)
+
+  /* ===== 6. LO QUE SOLO TIENEN LAS CANCIONES COMPLETAS ===== */
+  if (cancion.inicio) {
+    document.querySelector("#parte").textContent = cancion.parte;
+    document.querySelector("#inicio").textContent = cancion.inicio;
+    document.querySelector("#duracion").textContent = cancion.duracion;
+  } else {
+    document.querySelector("#datos").hidden = true;
+  }
+
+  if (cancion.nota) {
+    document.querySelector("#nota").textContent = cancion.nota;
+  } else if (cancion.parte) {
+    document.querySelector("#nota").textContent = "Suena la parte: " + cancion.parte + ".";
+  } else {
+    document.querySelector("#nota").hidden = true;
+  }
+
+  if (cancion.conteo) {
+    for (const fila of cancion.conteo) {
+      const tr = document.createElement("tr");
+      tr.innerHTML = `<td>${fila[0]}</td><td>${fila[1]}</td>`;
+      document.querySelector("#conteo").append(tr);
+    }
+  } else {
+    document.querySelector("#bloque-conteo").hidden = true;
+  }
+
+
+  /* ===== 7. CANCIÓN ANTERIOR Y SIGUIENTE ===== */
+  // Si llega al final, vuelve al inicio
   const anterior = todas[(posicion - 1 + todas.length) % todas.length];
   const siguiente = todas[(posicion + 1) % todas.length];
   document.querySelector("#anterior").href = "cancion.html?id=" + anterior.id;
   document.querySelector("#siguiente").href = "cancion.html?id=" + siguiente.id;
 
 
-  /* ===== 5. OTRAS CANCIONES DEL BLOQUE ===== */
-  for (const otra of todas) {
-    if (otra.id === cancion.id) continue;   // saltamos la que ya estamos viendo
+  /* ===== 8. MÁS CANCIONES: las 4 que siguen en la lista ===== */
+  for (let i = 1; i <= 4; i++) {
+    const otra = todas[(posicion + i) % todas.length];
     const card = document.createElement("article");
     card.className = "tarjeta";
     card.innerHTML = `
@@ -77,7 +112,7 @@ async function cargarCancion() {
         <b>${otra.palabra}</b>
       </a>
       <h3>${otra.titulo}</h3>
-      <p>${otra.grupo} · ${otra.duracion}</p>
+      <p>${otra.grupo}</p>
     `;
     otras.append(card);
   }
@@ -87,7 +122,7 @@ async function cargarCancion() {
 }
 
 
-/* ===== 6. INICIAR Y AVISAR SI FALLA ===== */
+/* ===== 9. INICIAR Y AVISAR SI FALLA ===== */
 cargarCancion().catch(function () {
   estado.textContent = "No se pudo cargar la canción.";
 });

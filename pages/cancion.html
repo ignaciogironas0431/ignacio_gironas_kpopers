@@ -58,7 +58,7 @@
           <h1 id="titulo"></h1>
           <p class="ficha-grupo" id="grupo"></p>
 
-          <div class="datos">
+          <div class="datos" id="datos">
             <div class="dato"><span>Parte que suena</span><strong id="parte"></strong></div>
             <div class="dato"><span>Empieza en</span><strong id="inicio"></strong></div>
             <div class="dato"><span>Duración</span><strong id="duracion"></strong></div>
@@ -66,10 +66,13 @@
 
           <p class="nota" id="nota"></p>
 
-          <h2 class="subtitulo">Ficha de conteo</h2>
-          <table class="conteo">
-            <tbody id="conteo"></tbody>
-          </table>
+          <!-- Solo algunas canciones tienen ficha de conteo -->
+          <div class="bloque-conteo" id="bloque-conteo">
+            <h2 class="subtitulo">Ficha de conteo</h2>
+            <table class="conteo">
+              <tbody id="conteo"></tbody>
+            </table>
+          </div>
 
           <div class="botones">
             <a class="boton boton-borde" id="coreografia" href="#">Ver coreografía completa ↗</a>
@@ -81,7 +84,7 @@
 
     <!-- OTRAS CANCIONES: también las pone el JavaScript -->
     <section>
-      <h2 class="subtitulo">Otras canciones del bloque</h2>
+      <h2 class="subtitulo">Más canciones que pueden sonar</h2>
       <div class="tarjetas" id="otras"></div>
     </section>
   </main>

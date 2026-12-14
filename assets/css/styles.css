@@ -332,8 +332,8 @@ section {
 .banners {
   display: grid;
   gap: 16px;
-  padding-bottom: 48px;
 }
+main > section:last-child { padding-bottom: 48px; }
 .banner {
   display: flex;
   flex-direction: column;
@@ -346,7 +346,8 @@ section {
 }
 .banner p { color: var(--texto-suave); }
 .banner-guia { border-color: var(--magenta); }
-.banner-guia a { color: var(--magenta); font-weight: 600; }
+.banner-guia a:not(.boton) { color: var(--magenta); font-weight: 600; }
+.banner-whatsapp { border-color: var(--lima); }
 
 
 /* ---------- 6. PIE DE PÁGINA ---------- */
@@ -501,23 +502,12 @@ section > h2 + p { margin-top: 8px; color: var(--texto-suave); }
   font-weight: 700;
 }
 
-/* Selector de mes */
-.semana {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
+/* Mes de la cartelera (no confundir con section.semana del inicio) */
+.mes {
   padding: 10px 20px;
   border: 1px solid var(--texto-suave);
   border-radius: 999px;
   font-weight: 600;
-}
-.semana button {
-  border: none;
-  background: none;
-  color: var(--texto);
-  font-size: 20px;
-  cursor: pointer;
 }
 
 /* Cartelera: un bloque por día */
@@ -941,6 +931,15 @@ details p { margin-top: 8px; color: var(--texto-suave); }
 .conteo tr:last-child td { border-bottom: none; }
 .conteo td:first-child { width: 90px; color: var(--menta); font-weight: 600; }
 
+/* Canciones con video horizontal (momento del video de RPD) */
+.ficha-ancha .video { max-width: none; }
+.ficha-ancha .video iframe { aspect-ratio: 16 / 9; }
+.bloque-conteo { display: flex; flex-direction: column; gap: 12px; width: 100%; }
+
+/* Carteles con nombres de grupo largos: letra más chica */
+.lista-repertorio a.cartel,
+#otras a.cartel { font-size: 34px; }
+
 /* Short de YouTube (video vertical) */
 .video { width: 100%; max-width: 340px; margin: 0 auto; }
 .video iframe {
@@ -985,7 +984,8 @@ details p { margin-top: 8px; color: var(--texto-suave); }
   .tarjetas { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
   .tarjeta { padding: 24px; }
 
-  .banners { grid-template-columns: 1fr 1fr; gap: 24px; padding-bottom: 80px; }
+  .banners { grid-template-columns: 1fr 1fr; gap: 24px; padding-bottom: 0; }
+  main > section:last-child { padding-bottom: 80px; }
   .banner { padding: 32px; }
   .banner h3 { font-size: 25px; }
   .titulo-seccion a { font-size: 16px; }
@@ -1002,6 +1002,7 @@ details p { margin-top: 8px; color: var(--texto-suave); }
     align-items: center;
     padding: 40px;
   }
+  .ficha-cancion.ficha-ancha { grid-template-columns: 1.3fr 1fr; }
   .ficha-cancion h1 { font-size: 61px; }
   .dato { padding: 16px; }
   .dato span { font-size: 13px; }
@@ -1044,7 +1045,7 @@ details p { margin-top: 8px; color: var(--texto-suave); }
   .convocatoria .boton { width: auto; }
 
   .campos { grid-template-columns: 1fr 1fr; gap: 24px; }
-  .fanclubs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .fanclubs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .guia { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .accesos-dos { grid-template-columns: 1fr 1fr; }
   .encabezado-fila .campo { width: 320px; }

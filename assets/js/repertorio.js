@@ -18,18 +18,24 @@ async function cargarRepertorio() {
   /* ===== 3. ARMAR LAS TARJETAS ===== */
   for (const categoria of datos.categorias) {
     for (const cancion of categoria.canciones) {
+      // La etiqueta solo aparece si sabemos qué parte suena
+      let etiqueta = "";
+      if (cancion.parte) {
+        etiqueta = `<span class="etiqueta">${cancion.parte}</span>`;
+      }
+
       const card = document.createElement("article");
       card.className = "tarjeta filtrable";
-      card.dataset.generacion = categoria.id;   // para el filtro: "4ta" o "3ra"
+      card.dataset.tipo = categoria.id;   // para el filtro: "girl", "boy" o "solista"
       card.innerHTML = `
         <a class="cartel cartel-${cancion.cartel}" href="cancion.html?id=${cancion.id}">
           <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
           <b>${cancion.palabra}</b>
         </a>
         <h3>${cancion.titulo}</h3>
-        <p>${cancion.grupo} · ${categoria.nombre} · ${cancion.duracion}</p>
-        <span class="etiqueta">${cancion.parte}</span>
-        <a href="cancion.html?id=${cancion.id}">Ver canción</a>
+        <p>${cancion.grupo} · ${categoria.nombre}</p>
+        ${etiqueta}
+        <a href="cancion.html?id=${cancion.id}">Ver tutorial</a>
       `;
       lista.append(card);
     }

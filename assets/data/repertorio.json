@@ -1,12 +1,12 @@
 {
   "categorias": [
     {
-      "id": "4ta",
-      "nombre": "4ta generación",
+      "id": "girl",
+      "nombre": "Girl group",
       "canciones": [
         {
           "id": "magnetic",
-          "titulo": "Magnetic",
+          "titulo": "MAGNETIC",
           "grupo": "ILLIT",
           "parte": "Coro",
           "inicio": "0:42",
@@ -36,8 +36,8 @@
         },
         {
           "id": "supernova",
-          "titulo": "Supernova",
-          "grupo": "aespa",
+          "titulo": "SUPERNOVA",
+          "grupo": "AESPA",
           "parte": "Coro + dance break",
           "inicio": "0:50",
           "duracion": "1:20",
@@ -65,44 +65,8 @@
           ]
         },
         {
-          "id": "chk-chk-boom",
-          "titulo": "Chk Chk Boom",
-          "grupo": "Stray Kids",
-          "parte": "Coro",
-          "inicio": "0:38",
-          "duracion": "1:00",
-          "nota": "Termina después del segundo coro.",
-          "video": "LvDuA0i3V-8",
-          "cartel": "aniversario",
-          "palabra": "SKZ",
-          "conteo": [
-            [
-              "1 – 8",
-              "Entrada al centro"
-            ],
-            [
-              "9 – 16",
-              "Paso del coro"
-            ],
-            [
-              "17 – 24",
-              "Giro y pose"
-            ],
-            [
-              "25 – 32",
-              "Cierre y salida"
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3ra",
-      "nombre": "3ra generación",
-      "canciones": [
-        {
           "id": "fancy",
-          "titulo": "Fancy",
+          "titulo": "FANCY",
           "grupo": "TWICE",
           "parte": "Coro",
           "inicio": "0:45",
@@ -131,8 +95,915 @@
           ]
         },
         {
+          "id": "what-is-love-twice",
+          "titulo": "WHAT IS LOVE?",
+          "grupo": "TWICE",
+          "cartel": "rpd",
+          "palabra": "TWICE",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 12
+          }
+        },
+        {
+          "id": "you-re-under-arrest-illit",
+          "titulo": "YOU'RE UNDER ARREST",
+          "grupo": "ILLIT",
+          "cartel": "aniversario",
+          "palabra": "ILLIT",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 43
+          }
+        },
+        {
+          "id": "tell-me-wonder-girls",
+          "titulo": "TELL ME",
+          "grupo": "WONDER GIRLS",
+          "cartel": "guia",
+          "palabra": "WONDER GIRLS",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 110
+          }
+        },
+        {
+          "id": "pinky-up-katseye",
+          "titulo": "PINKY UP",
+          "grupo": "KATSEYE",
+          "cartel": "trueque",
+          "palabra": "KATSEYE",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 188
+          },
+          "parte": "Dance break"
+        },
+        {
+          "id": "love-options-bestie",
+          "titulo": "LOVE OPTIONS",
+          "grupo": "BESTIE",
+          "cartel": "concurso",
+          "palabra": "BESTIE",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 222
+          }
+        },
+        {
+          "id": "choom-babymonster",
+          "titulo": "CHOOM",
+          "grupo": "BABYMONSTER",
+          "cartel": "rpd",
+          "palabra": "BABYMON",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 316
+          }
+        },
+        {
+          "id": "iconic-by-mistake-katsserallit",
+          "titulo": "ICONIC BY MISTAKE",
+          "grupo": "KATSSERALLIT",
+          "cartel": "show",
+          "palabra": "KATSSE",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 390
+          }
+        },
+        {
+          "id": "bboom-bboom-momoland",
+          "titulo": "BBOOM BBOOM",
+          "grupo": "MOMOLAND",
+          "cartel": "guia",
+          "palabra": "MOMOLAND",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 415
+          }
+        },
+        {
+          "id": "sun-kiss-tuide",
+          "titulo": "SUN KISS",
+          "grupo": "TUIDE",
+          "cartel": "trueque",
+          "palabra": "TUIDE",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 491
+          }
+        },
+        {
+          "id": "miniskirt-aoa",
+          "titulo": "MINISKIRT",
+          "grupo": "AOA",
+          "cartel": "concurso",
+          "palabra": "AOA",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 523
+          }
+        },
+        {
+          "id": "kiss-n-tell-aespa",
+          "titulo": "KISS N TELL",
+          "grupo": "AESPA",
+          "cartel": "fanclubs",
+          "palabra": "AESPA",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 577
+          }
+        },
+        {
+          "id": "boompala-le-sserafim",
+          "titulo": "BOOMPALA",
+          "grupo": "LE SSERAFIM",
+          "cartel": "aniversario",
+          "palabra": "LSF",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 647
+          }
+        },
+        {
+          "id": "gee-snsd",
+          "titulo": "GEE",
+          "grupo": "SNSD",
+          "cartel": "show",
+          "palabra": "SNSD",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 691
+          }
+        },
+        {
+          "id": "ddu-du-ddu-du-blackpink",
+          "titulo": "DDU-DU DDU-DU",
+          "grupo": "BLACKPINK",
+          "cartel": "concurso",
+          "palabra": "BLACKPINK",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 826
+          }
+        },
+        {
+          "id": "lemonade-aespa",
+          "titulo": "LEMONADE",
+          "grupo": "AESPA",
+          "cartel": "fanclubs",
+          "palabra": "AESPA",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 850
+          }
+        },
+        {
+          "id": "cherry-bomb-nct",
+          "titulo": "CHERRY BOMB",
+          "grupo": "NCT",
+          "cartel": "rpd",
+          "palabra": "NCT",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 877
+          },
+          "parte": "Intro"
+        },
+        {
+          "id": "it-s-me-illit",
+          "titulo": "IT'S ME",
+          "grupo": "ILLIT",
+          "cartel": "aniversario",
+          "palabra": "ILLIT",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 903
+          }
+        },
+        {
+          "id": "dalla-dalla-itzy",
+          "titulo": "DALLA DALLA",
+          "grupo": "ITZY",
+          "cartel": "show",
+          "palabra": "ITZY",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 943
+          }
+        },
+        {
+          "id": "rude-hearts2hearts",
+          "titulo": "RUDE!",
+          "grupo": "HEARTS2HEARTS",
+          "cartel": "proyeccion",
+          "palabra": "H2H",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 1018
+          }
+        },
+        {
+          "id": "celebration-le-sserafim",
+          "titulo": "CELEBRATION",
+          "grupo": "LE SSERAFIM",
+          "cartel": "concurso",
+          "palabra": "LSF",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 1078
+          }
+        },
+        {
+          "id": "red-flavor-red-velvet",
+          "titulo": "RED FLAVOR",
+          "grupo": "RED VELVET",
+          "cartel": "fanclubs",
+          "palabra": "RED VELVET",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 1098
+          }
+        },
+        {
+          "id": "neon-a2o-lite",
+          "titulo": "NEON",
+          "grupo": "A2O LITE",
+          "cartel": "rpd",
+          "palabra": "A2O LITE",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 1121
+          }
+        },
+        {
+          "id": "animal-katseye",
+          "titulo": "ANIMAL",
+          "grupo": "KATSEYE",
+          "cartel": "guia",
+          "palabra": "KATSEYE",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 1210
+          }
+        },
+        {
+          "id": "bang-bang-ive",
+          "titulo": "BANG BANG",
+          "grupo": "IVE",
+          "cartel": "trueque",
+          "palabra": "IVE",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 1287
+          }
+        },
+        {
+          "id": "4-walls-f-x",
+          "titulo": "4 WALLS",
+          "grupo": "F(X)",
+          "cartel": "concurso",
+          "palabra": "F(X)",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 1320
+          }
+        },
+        {
+          "id": "lemon-tang-hearts2hearts",
+          "titulo": "LEMON TANG",
+          "grupo": "HEARTS2HEARTS",
+          "cartel": "fanclubs",
+          "palabra": "H2H",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 1342
+          }
+        },
+        {
+          "id": "hootie-frutti-katseye",
+          "titulo": "HOOTIE FRUTTI",
+          "grupo": "KATSEYE",
+          "cartel": "show",
+          "palabra": "KATSEYE",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 1425
+          }
+        },
+        {
+          "id": "drip-babymonster",
+          "titulo": "DRIP",
+          "grupo": "BABYMONSTER",
+          "cartel": "proyeccion",
+          "palabra": "BABYMON",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 58
+          }
+        },
+        {
+          "id": "next-level-aespa",
+          "titulo": "NEXT LEVEL",
+          "grupo": "AESPA",
+          "cartel": "fanclubs",
+          "palabra": "AESPA",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 268
+          }
+        },
+        {
+          "id": "wannabe-itzy",
+          "titulo": "WANNABE",
+          "grupo": "ITZY",
+          "cartel": "show",
+          "palabra": "ITZY",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 380
+          }
+        },
+        {
+          "id": "tomboy-i-dle",
+          "titulo": "TOMBOY",
+          "grupo": "I-DLE",
+          "cartel": "proyeccion",
+          "palabra": "I-DLE",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 451
+          }
+        },
+        {
+          "id": "ep-tbw-le-sserafim",
+          "titulo": "EP&TBW",
+          "grupo": "LE SSERAFIM",
+          "cartel": "concurso",
+          "palabra": "LSF",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 558
+          }
+        },
+        {
+          "id": "boombayah-blackpink",
+          "titulo": "BOOMBAYAH",
+          "grupo": "BLACKPINK",
+          "cartel": "fanclubs",
+          "palabra": "BLACKPINK",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 607
+          }
+        },
+        {
+          "id": "i-can-t-stop-me-twice",
+          "titulo": "I CAN'T STOP ME",
+          "grupo": "TWICE",
+          "cartel": "rpd",
+          "palabra": "TWICE",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 724
+          }
+        },
+        {
+          "id": "gnarly-katseye",
+          "titulo": "GNARLY",
+          "grupo": "KATSEYE",
+          "cartel": "show",
+          "palabra": "KATSEYE",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 803
+          }
+        },
+        {
+          "id": "dice-nmixx",
+          "titulo": "DICE",
+          "grupo": "NMIXX",
+          "cartel": "guia",
+          "palabra": "NMIXX",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 843
+          }
+        },
+        {
+          "id": "crazy-le-sserafim",
+          "titulo": "CRAZY",
+          "grupo": "LE SSERAFIM",
+          "cartel": "trueque",
+          "palabra": "LSF",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 954
+          }
+        },
+        {
+          "id": "jellyous-illit",
+          "titulo": "JELLYOUS",
+          "grupo": "ILLIT",
+          "cartel": "rpd",
+          "palabra": "ILLIT",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1057
+          }
+        },
+        {
+          "id": "cheer-up-twice",
+          "titulo": "CHEER UP",
+          "grupo": "TWICE",
+          "cartel": "show",
+          "palabra": "TWICE",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1136
+          }
+        },
+        {
+          "id": "drama-aespa",
+          "titulo": "DRAMA",
+          "grupo": "AESPA",
+          "cartel": "proyeccion",
+          "palabra": "AESPA",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1195
+          }
+        },
+        {
+          "id": "404-kiiikiii",
+          "titulo": "404",
+          "grupo": "KIIIKIII",
+          "cartel": "fanclubs",
+          "palabra": "KIIIKIII",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1318
+          }
+        },
+        {
+          "id": "gabriela-katseye",
+          "titulo": "GABRIELA",
+          "grupo": "KATSEYE",
+          "cartel": "rpd",
+          "palabra": "KATSEYE",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1375
+          }
+        },
+        {
+          "id": "ditto-newjeans",
+          "titulo": "DITTO",
+          "grupo": "NEWJEANS",
+          "cartel": "aniversario",
+          "palabra": "NEWJEANS",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1410
+          }
+        },
+        {
+          "id": "i-am-ive",
+          "titulo": "I AM",
+          "grupo": "IVE",
+          "cartel": "guia",
+          "palabra": "IVE",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1499
+          }
+        },
+        {
+          "id": "psycho-red-velvet",
+          "titulo": "PSYCHO",
+          "grupo": "RED VELVET",
+          "cartel": "trueque",
+          "palabra": "RED VELVET",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1598
+          }
+        },
+        {
+          "id": "dun-dun-everglow",
+          "titulo": "DUN DUN",
+          "grupo": "EVERGLOW",
+          "cartel": "concurso",
+          "palabra": "EVERGLOW",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1718
+          }
+        },
+        {
+          "id": "secret-story-of-the-swan-iz-one",
+          "titulo": "SECRET STORY OF THE SWAN",
+          "grupo": "IZ*ONE",
+          "cartel": "rpd",
+          "palabra": "IZ*ONE",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1811
+          }
+        },
+        {
+          "id": "that-s-a-no-no-itzy",
+          "titulo": "THAT'S A NO NO",
+          "grupo": "ITZY",
+          "cartel": "show",
+          "palabra": "ITZY",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1882
+          }
+        },
+        {
+          "id": "debut-katseye",
+          "titulo": "DEBUT",
+          "grupo": "KATSEYE",
+          "cartel": "proyeccion",
+          "palabra": "KATSEYE",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1971
+          }
+        },
+        {
+          "id": "fact-check-nct",
+          "titulo": "FACT CHECK",
+          "grupo": "NCT",
+          "cartel": "trueque",
+          "palabra": "NCT",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1999
+          }
+        },
+        {
+          "id": "o-o-nmixx",
+          "titulo": "O.O",
+          "grupo": "NMIXX",
+          "cartel": "concurso",
+          "palabra": "NMIXX",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2032
+          }
+        },
+        {
+          "id": "jump-blackpink",
+          "titulo": "JUMP",
+          "grupo": "BLACKPINK",
+          "cartel": "rpd",
+          "palabra": "BLACKPINK",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2080
+          }
+        },
+        {
+          "id": "spaghetti-le-sserafim",
+          "titulo": "SPAGHETTI",
+          "grupo": "LE SSERAFIM",
+          "cartel": "guia",
+          "palabra": "LSF",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2246
+          }
+        },
+        {
+          "id": "loco-itzy",
+          "titulo": "LOCO",
+          "grupo": "ITZY",
+          "cartel": "trueque",
+          "palabra": "ITZY",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2340
+          }
+        },
+        {
+          "id": "kill-this-love-blackpink",
+          "titulo": "KILL THIS LOVE",
+          "grupo": "BLACKPINK",
+          "cartel": "concurso",
+          "palabra": "BLACKPINK",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2375
+          }
+        },
+        {
+          "id": "russian-roulette-red-velvet",
+          "titulo": "RUSSIAN ROULETTE",
+          "grupo": "RED VELVET",
+          "cartel": "rpd",
+          "palabra": "RED VELVET",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2430
+          }
+        },
+        {
+          "id": "blue-valentine-nmixx",
+          "titulo": "BLUE VALENTINE",
+          "grupo": "NMIXX",
+          "cartel": "aniversario",
+          "palabra": "NMIXX",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2466
+          }
+        },
+        {
+          "id": "queencard-i-dle",
+          "titulo": "QUEENCARD",
+          "grupo": "I-DLE",
+          "cartel": "guia",
+          "palabra": "I-DLE",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2535
+          }
+        },
+        {
+          "id": "meow-meovv",
+          "titulo": "MEOW",
+          "grupo": "MEOVV",
+          "cartel": "trueque",
+          "palabra": "MEOVV",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2608
+          }
+        },
+        {
+          "id": "love-dive-ive",
+          "titulo": "LOVE DIVE",
+          "grupo": "IVE",
+          "cartel": "fanclubs",
+          "palabra": "IVE",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2677
+          }
+        },
+        {
+          "id": "super-shy-newjeans",
+          "titulo": "SUPER SHY",
+          "grupo": "NEWJEANS",
+          "cartel": "rpd",
+          "palabra": "NEWJEANS",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2717
+          }
+        },
+        {
+          "id": "pink-venom-blackpink",
+          "titulo": "PINK VENOM",
+          "grupo": "BLACKPINK",
+          "cartel": "show",
+          "palabra": "BLACKPINK",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 100
+          }
+        },
+        {
+          "id": "not-cute-anymore-illit",
+          "titulo": "NOT CUTE ANYMORE",
+          "grupo": "ILLIT",
+          "cartel": "guia",
+          "palabra": "ILLIT",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 373
+          }
+        },
+        {
+          "id": "the-feels-twice",
+          "titulo": "THE FEELS",
+          "grupo": "TWICE",
+          "cartel": "proyeccion",
+          "palabra": "TWICE",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 445
+          }
+        },
+        {
+          "id": "how-you-like-that-blackpink",
+          "titulo": "HOW YOU LIKE THAT",
+          "grupo": "BLACKPINK",
+          "cartel": "trueque",
+          "palabra": "BLACKPINK",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 479
+          }
+        },
+        {
+          "id": "black-mamba-aespa",
+          "titulo": "BLACK MAMBA",
+          "grupo": "AESPA",
+          "cartel": "fanclubs",
+          "palabra": "AESPA",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 582
+          }
+        },
+        {
+          "id": "eleven-ive",
+          "titulo": "ELEVEN",
+          "grupo": "IVE",
+          "cartel": "show",
+          "palabra": "IVE",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 714
+          }
+        },
+        {
+          "id": "bad-boy-red-velvet",
+          "titulo": "BAD BOY",
+          "grupo": "RED VELVET",
+          "cartel": "guia",
+          "palabra": "RED VELVET",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 743
+          }
+        },
+        {
+          "id": "strategy-twice",
+          "titulo": "STRATEGY",
+          "grupo": "TWICE",
+          "cartel": "proyeccion",
+          "palabra": "TWICE",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 942
+          }
+        },
+        {
+          "id": "attention-newjeans",
+          "titulo": "ATTENTION",
+          "grupo": "NEWJEANS",
+          "cartel": "fanclubs",
+          "palabra": "NEWJEANS",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 1463
+          }
+        },
+        {
+          "id": "whiplash-aespa",
+          "titulo": "WHIPLASH",
+          "grupo": "AESPA",
+          "cartel": "rpd",
+          "palabra": "AESPA",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 1661
+          }
+        },
+        {
+          "id": "likey-twice",
+          "titulo": "LIKEY",
+          "grupo": "TWICE",
+          "cartel": "show",
+          "palabra": "TWICE",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 1727
+          }
+        },
+        {
+          "id": "batter-up-babymonster",
+          "titulo": "BATTER UP",
+          "grupo": "BABYMONSTER",
+          "cartel": "trueque",
+          "palabra": "BABYMON",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 1941
+          }
+        },
+        {
+          "id": "sneakers-itzy",
+          "titulo": "SNEAKERS",
+          "grupo": "ITZY",
+          "cartel": "fanclubs",
+          "palabra": "ITZY",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 2035
+          }
+        },
+        {
+          "id": "after-school-weeekly",
+          "titulo": "AFTER SCHOOL",
+          "grupo": "WEEEKLY",
+          "cartel": "rpd",
+          "palabra": "WEEEKLY",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 2059
+          }
+        },
+        {
+          "id": "touch-katseye",
+          "titulo": "TOUCH",
+          "grupo": "KATSEYE",
+          "cartel": "show",
+          "palabra": "KATSEYE",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 2151
+          }
+        },
+        {
+          "id": "la-vie-en-rose-iz-one",
+          "titulo": "LA VIE EN ROSE",
+          "grupo": "IZ*ONE",
+          "cartel": "guia",
+          "palabra": "IZ*ONE",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 2251
+          }
+        },
+        {
+          "id": "antifragile-le-sserafim",
+          "titulo": "ANTIFRAGILE",
+          "grupo": "LE SSERAFIM",
+          "cartel": "proyeccion",
+          "palabra": "LSF",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 2334
+          }
+        },
+        {
+          "id": "savage-aespa",
+          "titulo": "SAVAGE",
+          "grupo": "AESPA",
+          "cartel": "trueque",
+          "palabra": "AESPA",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 2368
+          }
+        }
+      ]
+    },
+    {
+      "id": "boy",
+      "nombre": "Boy group",
+      "canciones": [
+        {
+          "id": "chk-chk-boom",
+          "titulo": "CHK CHK BOOM",
+          "grupo": "STRAY KIDS",
+          "parte": "Coro",
+          "inicio": "0:38",
+          "duracion": "1:00",
+          "nota": "Termina después del segundo coro.",
+          "video": "LvDuA0i3V-8",
+          "cartel": "aniversario",
+          "palabra": "SKZ",
+          "conteo": [
+            [
+              "1 – 8",
+              "Entrada al centro"
+            ],
+            [
+              "9 – 16",
+              "Paso del coro"
+            ],
+            [
+              "17 – 24",
+              "Giro y pose"
+            ],
+            [
+              "25 – 32",
+              "Cierre y salida"
+            ]
+          ]
+        },
+        {
           "id": "love-shot",
-          "titulo": "Love Shot",
+          "titulo": "LOVE SHOT",
           "grupo": "EXO",
           "parte": "Coro",
           "inicio": "0:55",
@@ -159,6 +1030,619 @@
               "Cierre y salida"
             ]
           ]
+        },
+        {
+          "id": "bloody-paradise-enhypen",
+          "titulo": "BLOODY PARADISE",
+          "grupo": "ENHYPEN",
+          "cartel": "show",
+          "palabra": "ENHYPEN",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 78
+          }
+        },
+        {
+          "id": "redred-cortis",
+          "titulo": "REDRED",
+          "grupo": "CORTIS",
+          "cartel": "proyeccion",
+          "palabra": "CORTIS",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 149
+          }
+        },
+        {
+          "id": "bang-bang-bang-bigbang",
+          "titulo": "BANG BANG BANG",
+          "grupo": "BIGBANG",
+          "cartel": "fanclubs",
+          "palabra": "BIGBANG",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 277
+          }
+        },
+        {
+          "id": "miroh-stray-kids",
+          "titulo": "MIROH",
+          "grupo": "STRAY KIDS",
+          "cartel": "aniversario",
+          "palabra": "SKZ",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 352
+          }
+        },
+        {
+          "id": "idol-bts",
+          "titulo": "IDOL",
+          "grupo": "BTS",
+          "cartel": "proyeccion",
+          "palabra": "BTS",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 454
+          }
+        },
+        {
+          "id": "replay-shinee",
+          "titulo": "REPLAY",
+          "grupo": "SHINEE",
+          "cartel": "rpd",
+          "palabra": "SHINEE",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 619
+          }
+        },
+        {
+          "id": "bad-ateez",
+          "titulo": "BAD",
+          "grupo": "ATEEZ",
+          "cartel": "guia",
+          "palabra": "ATEEZ",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 720
+          },
+          "parte": "Dance break"
+        },
+        {
+          "id": "very-nice-seventeen",
+          "titulo": "VERY NICE",
+          "grupo": "SEVENTEEN",
+          "cartel": "trueque",
+          "palabra": "SEVENTEEN",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 801
+          }
+        },
+        {
+          "id": "acai-cortis",
+          "titulo": "ACAI",
+          "grupo": "CORTIS",
+          "cartel": "guia",
+          "palabra": "CORTIS",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 985
+          }
+        },
+        {
+          "id": "monster-exo",
+          "titulo": "MONSTER",
+          "grupo": "EXO",
+          "cartel": "trueque",
+          "palabra": "EXO",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 1044
+          }
+        },
+        {
+          "id": "this-that-stray-kids",
+          "titulo": "THIS & THAT",
+          "grupo": "STRAY KIDS",
+          "cartel": "aniversario",
+          "palabra": "SKZ",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 1151
+          }
+        },
+        {
+          "id": "lucifer-shinee",
+          "titulo": "LUCIFER",
+          "grupo": "SHINEE",
+          "cartel": "proyeccion",
+          "palabra": "SHINEE",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 1247
+          },
+          "parte": "Intro"
+        },
+        {
+          "id": "my-house-2pm",
+          "titulo": "MY HOUSE",
+          "grupo": "2PM",
+          "cartel": "rpd",
+          "palabra": "2PM",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 1364
+          }
+        },
+        {
+          "id": "knife-enhypen",
+          "titulo": "KNIFE",
+          "grupo": "ENHYPEN",
+          "cartel": "aniversario",
+          "palabra": "ENHYPEN",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 1394
+          }
+        },
+        {
+          "id": "go-cortis",
+          "titulo": "GO!",
+          "grupo": "CORTIS",
+          "cartel": "guia",
+          "palabra": "CORTIS",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 38
+          }
+        },
+        {
+          "id": "lalalala-stray-kids",
+          "titulo": "LALALALA",
+          "grupo": "STRAY KIDS",
+          "cartel": "trueque",
+          "palabra": "SKZ",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 84
+          }
+        },
+        {
+          "id": "bite-me-enhypen",
+          "titulo": "BITE ME",
+          "grupo": "ENHYPEN",
+          "cartel": "concurso",
+          "palabra": "ENHYPEN",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 171
+          }
+        },
+        {
+          "id": "boy-with-luv-bts",
+          "titulo": "BOY WITH LUV",
+          "grupo": "BTS",
+          "cartel": "rpd",
+          "palabra": "BTS",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 302
+          }
+        },
+        {
+          "id": "ceremony-stray-kids",
+          "titulo": "CEREMONY",
+          "grupo": "STRAY KIDS",
+          "cartel": "guia",
+          "palabra": "SKZ",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 418
+          }
+        },
+        {
+          "id": "super-seventeen",
+          "titulo": "SUPER",
+          "grupo": "SEVENTEEN",
+          "cartel": "trueque",
+          "palabra": "SEVENTEEN",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 521
+          }
+        },
+        {
+          "id": "deja-vu-txt",
+          "titulo": "DEJA VU",
+          "grupo": "TXT",
+          "cartel": "aniversario",
+          "palabra": "TXT",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 772
+          }
+        },
+        {
+          "id": "moonwalkin-lngshot",
+          "titulo": "MOONWALKIN'",
+          "grupo": "LNGSHOT",
+          "cartel": "proyeccion",
+          "palabra": "LNGSHOT",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 874
+          }
+        },
+        {
+          "id": "dynamite-bts",
+          "titulo": "DYNAMITE",
+          "grupo": "BTS",
+          "cartel": "concurso",
+          "palabra": "BTS",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 993
+          }
+        },
+        {
+          "id": "paradoxxx-invasion-enhypen",
+          "titulo": "PARADOXXX INVASION",
+          "grupo": "ENHYPEN",
+          "cartel": "fanclubs",
+          "palabra": "ENHYPEN",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1019
+          }
+        },
+        {
+          "id": "get-a-guitar-riize",
+          "titulo": "GET A GUITAR",
+          "grupo": "RIIZE",
+          "cartel": "guia",
+          "palabra": "RIIZE",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1167
+          }
+        },
+        {
+          "id": "crazy-form-ateez",
+          "titulo": "CRAZY FORM",
+          "grupo": "ATEEZ",
+          "cartel": "trueque",
+          "palabra": "ATEEZ",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1233
+          }
+        },
+        {
+          "id": "sweet-venom-enhypen",
+          "titulo": "SWEET VENOM",
+          "grupo": "ENHYPEN",
+          "cartel": "concurso",
+          "palabra": "ENHYPEN",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1285
+          }
+        },
+        {
+          "id": "back-door-stray-kids",
+          "titulo": "BACK DOOR",
+          "grupo": "STRAY KIDS",
+          "cartel": "show",
+          "palabra": "SKZ",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1474
+          }
+        },
+        {
+          "id": "sugar-rush-ride-txt",
+          "titulo": "SUGAR RUSH RIDE",
+          "grupo": "TXT",
+          "cartel": "proyeccion",
+          "palabra": "TXT",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1559
+          }
+        },
+        {
+          "id": "dna-bts",
+          "titulo": "DNA",
+          "grupo": "BTS",
+          "cartel": "fanclubs",
+          "palabra": "BTS",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1751
+          }
+        },
+        {
+          "id": "given-taken-enhypen",
+          "titulo": "GIVEN-TAKEN",
+          "grupo": "ENHYPEN",
+          "cartel": "aniversario",
+          "palabra": "ENHYPEN",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1838
+          }
+        },
+        {
+          "id": "happily-ever-after-txt",
+          "titulo": "HAPPILY EVER AFTER",
+          "grupo": "TXT",
+          "cartel": "guia",
+          "palabra": "TXT",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1923
+          }
+        },
+        {
+          "id": "thunderous-stray-kids",
+          "titulo": "THUNDEROUS",
+          "grupo": "STRAY KIDS",
+          "cartel": "fanclubs",
+          "palabra": "SKZ",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2057
+          }
+        },
+        {
+          "id": "blood-sweat-tears-bts",
+          "titulo": "BLOOD,SWEAT & TEARS",
+          "grupo": "BTS",
+          "cartel": "aniversario",
+          "palabra": "BTS",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2161
+          }
+        },
+        {
+          "id": "love-language-txt",
+          "titulo": "LOVE LANGUAGE",
+          "grupo": "TXT",
+          "cartel": "show",
+          "palabra": "TXT",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2211
+          }
+        },
+        {
+          "id": "fever-enhypen",
+          "titulo": "FEVER",
+          "grupo": "ENHYPEN",
+          "cartel": "proyeccion",
+          "palabra": "ENHYPEN",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2306
+          }
+        },
+        {
+          "id": "hollywood-action-boynextdoor",
+          "titulo": "HOLLYWOOD ACTION",
+          "grupo": "BOYNEXTDOOR",
+          "cartel": "fanclubs",
+          "palabra": "BND",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2403
+          }
+        },
+        {
+          "id": "energetic-wanna-one",
+          "titulo": "ENERGETIC",
+          "grupo": "WANNA ONE",
+          "cartel": "show",
+          "palabra": "WANNA ONE",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2497
+          }
+        },
+        {
+          "id": "can-t-you-see-me-txt",
+          "titulo": "CAN'T YOU SEE ME",
+          "grupo": "TXT",
+          "cartel": "proyeccion",
+          "palabra": "TXT",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2571
+          }
+        },
+        {
+          "id": "god-s-menu-stray-kids",
+          "titulo": "GOD'S MENU",
+          "grupo": "STRAY KIDS",
+          "cartel": "concurso",
+          "palabra": "SKZ",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2644
+          }
+        },
+        {
+          "id": "maestro-seventeen",
+          "titulo": "MAESTRO",
+          "grupo": "SEVENTEEN",
+          "cartel": "aniversario",
+          "palabra": "SEVENTEEN",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 2750
+          }
+        },
+        {
+          "id": "maniac-stray-kids",
+          "titulo": "MANIAC",
+          "grupo": "STRAY KIDS",
+          "cartel": "rpd",
+          "palabra": "SKZ",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 612
+          }
+        },
+        {
+          "id": "hot-seventeen",
+          "titulo": "HOT",
+          "grupo": "SEVENTEEN",
+          "cartel": "aniversario",
+          "palabra": "SEVENTEEN",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 673
+          }
+        },
+        {
+          "id": "ko-ko-bop-exo",
+          "titulo": "KO KO BOP",
+          "grupo": "EXO",
+          "cartel": "trueque",
+          "palabra": "EXO",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 1063
+          }
+        },
+        {
+          "id": "in-bloom-zerobaseone",
+          "titulo": "IN BLOOM",
+          "grupo": "ZEROBASEONE",
+          "cartel": "guia",
+          "palabra": "ZB1",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 1801
+          }
+        },
+        {
+          "id": "fake-love-bts",
+          "titulo": "FAKE LOVE",
+          "grupo": "BTS",
+          "cartel": "proyeccion",
+          "palabra": "BTS",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 1871
+          }
+        },
+        {
+          "id": "xo-enhypen",
+          "titulo": "XO",
+          "grupo": "ENHYPEN",
+          "cartel": "concurso",
+          "palabra": "ENHYPEN",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 2005
+          }
+        },
+        {
+          "id": "butter-bts",
+          "titulo": "BUTTER",
+          "grupo": "BTS",
+          "cartel": "aniversario",
+          "palabra": "BTS",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 2090
+          }
+        }
+      ]
+    },
+    {
+      "id": "solista",
+      "nombre": "Solista",
+      "canciones": [
+        {
+          "id": "catch-catch-yena",
+          "titulo": "CATCH CATCH",
+          "grupo": "YENA",
+          "cartel": "proyeccion",
+          "palabra": "YENA",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 760
+          }
+        },
+        {
+          "id": "solo-jennie",
+          "titulo": "SOLO",
+          "grupo": "JENNIE",
+          "cartel": "show",
+          "palabra": "JENNIE",
+          "rpd": {
+            "video": "a0Yi5uHsZPQ",
+            "segundo": 1182
+          }
+        },
+        {
+          "id": "like-jennie-jennie",
+          "titulo": "LIKE JENNIE",
+          "grupo": "JENNIE",
+          "cartel": "aniversario",
+          "palabra": "JENNIE",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 342
+          }
+        },
+        {
+          "id": "3d-jungkook",
+          "titulo": "3D",
+          "grupo": "JUNGKOOK",
+          "cartel": "aniversario",
+          "palabra": "JUNGKOOK",
+          "rpd": {
+            "video": "fdYZmoRLBDU",
+            "segundo": 1100
+          }
+        },
+        {
+          "id": "gashina-sunmi",
+          "titulo": "GASHINA",
+          "grupo": "SUNMI",
+          "cartel": "concurso",
+          "palabra": "SUNMI",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 555
+          }
+        },
+        {
+          "id": "seven-jungkook",
+          "titulo": "SEVEN",
+          "grupo": "JUNGKOOK",
+          "cartel": "concurso",
+          "palabra": "JUNGKOOK",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 1198
+          }
+        },
+        {
+          "id": "killin-it-girl-j-hope",
+          "titulo": "KILLIN IT GIRL",
+          "grupo": "J-HOPE",
+          "cartel": "aniversario",
+          "palabra": "J-HOPE",
+          "rpd": {
+            "video": "nn8LOCCePVA",
+            "segundo": 1700
+          }
         }
       ]
     }
