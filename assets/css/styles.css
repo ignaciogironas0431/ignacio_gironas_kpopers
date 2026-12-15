@@ -39,7 +39,8 @@
 
 body {
   margin: 0;
-  background-color: var(--fondo);
+  /* brillo rosado arriba, como las luces de un escenario */
+  background: radial-gradient(ellipse 90% 500px at 50% 0, rgba(243, 29, 172, 0.16), transparent 70%) no-repeat, var(--fondo);
   color: var(--texto);
   font-family: var(--fuente-texto);
   font-size: 16px;
@@ -115,7 +116,17 @@ img {
   font-family: var(--fuente-titulos);
   font-size: 28px;
   text-transform: uppercase;
-  color: var(--magenta);
+  /* texto con degradado de la paleta */
+  background: linear-gradient(90deg, var(--magenta), var(--lavanda), var(--cian));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.logo::after {
+  content: " ✦";
+  color: var(--menta);
+  -webkit-text-fill-color: var(--menta);
+  font-size: 18px;
 }
 
 
@@ -953,6 +964,111 @@ details p { margin-top: 8px; color: var(--texto-suave); }
 #estado { margin-top: 16px; color: var(--texto-suave); }
 
 
+/* ---------- 12. PERSONALIDAD ---------- */
+
+/* Cinta que corre debajo de la cabecera */
+.cinta {
+  overflow: hidden;
+  padding: 8px 0;
+  background-color: var(--magenta);
+  color: var(--fondo);
+  font-family: var(--fuente-titulos);
+  font-size: 16px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+.cinta p {
+  display: inline-block;
+  animation: correr 40s linear infinite;
+}
+@keyframes correr {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }   /* el texto está dos veces, así no se nota el salto */
+}
+
+/* Tarjetas tipo photocard: se inclinan un poco al pasar el mouse */
+.tarjeta,
+.acceso {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.tarjeta:hover,
+.acceso:hover {
+  transform: translateY(-4px) rotate(-1deg);
+  box-shadow: 0 8px 24px rgba(243, 29, 172, 0.25);
+}
+
+/* CARTELERA: cada día parece una entrada (ticket) con muescas a los lados */
+.dia > h2 {
+  display: inline-block;
+  padding: 8px 28px;
+  border-radius: 8px;
+  background-color: var(--magenta);
+  color: var(--fondo);
+  font-family: var(--fuente-titulos);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  /* las muescas: dos círculos "recortados" a los costados */
+  -webkit-mask: radial-gradient(circle 8px at 0 50%, transparent 98%, #000) left / 51% 100% no-repeat,
+                radial-gradient(circle 8px at 100% 50%, transparent 98%, #000) right / 51% 100% no-repeat;
+  mask: radial-gradient(circle 8px at 0 50%, transparent 98%, #000) left / 51% 100% no-repeat,
+        radial-gradient(circle 8px at 100% 50%, transparent 98%, #000) right / 51% 100% no-repeat;
+}
+
+/* EN VIVO: el bloque "Ahora" late */
+.horario li.ahora { animation: latir 1.6s ease-in-out infinite; }
+@keyframes latir {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(94, 252, 212, 0.6); }
+  50%      { box-shadow: 0 0 0 10px rgba(94, 252, 212, 0); }
+}
+
+/* RPD: cartel grande arriba del repertorio */
+.rpd-hero {
+  height: 160px;
+  margin-bottom: 16px;
+  border-radius: var(--radio);
+  font-size: 40px;
+}
+.rpd-hero .barras i { animation-duration: 0.5s; }   /* barras más rápidas: más euforia */
+
+/* FICHA DE CANCIÓN: el video con marco de pantalla de escenario */
+.ficha-cancion .video {
+  padding: 8px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, var(--magenta), var(--lavanda), var(--cian));
+  box-shadow: 0 0 40px rgba(243, 29, 172, 0.35);
+}
+.ficha-cancion .video iframe { display: block; border-radius: 16px; }
+
+/* INSCRIPCIONES: cuando quedan pocos cupos, la barra cambia de color */
+.pocos { border-color: var(--menta); }
+.pocos .barra span { background-color: var(--menta); }
+
+/* FANCLUBS: tarjetas con forma de photocard (borde tornasol y logo grande) */
+.fanclub {
+  align-items: center;
+  padding: 28px 20px;
+  border: 2px solid transparent;
+  text-align: center;
+  background: linear-gradient(var(--fondo-tarjeta), var(--fondo-tarjeta)) padding-box,
+              linear-gradient(135deg, var(--magenta), var(--lavanda), var(--cian), var(--menta)) border-box;
+}
+.fanclub .fanclub-top { flex-direction: column; }
+.fanclub .logo-fanclub {
+  width: 96px;
+  height: 96px;
+  background: linear-gradient(135deg, var(--magenta), var(--lavanda));
+  font-family: var(--fuente-titulos);
+  font-size: 26px;
+  font-weight: 400;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cinta p,
+  .horario li.ahora { animation: none; }
+}
+
+
 /* ---------- 11. COMPUTADORA (pantallas de 900px o más) ---------- */
 @media (min-width: 900px) {
   :root {
@@ -1027,6 +1143,7 @@ details p { margin-top: 8px; color: var(--texto-suave); }
   .subtitulo { font-size: 25px; }
   .caja .subtitulo { font-size: 20px; }
   .lead { font-size: 20px; }
+  .rpd-hero { height: 260px; font-size: 90px; }
 
   /* Cartelera: días uno al lado del otro, tarjetas de 300px */
   .dias { display: flex; flex-wrap: wrap; gap: 32px 24px; }

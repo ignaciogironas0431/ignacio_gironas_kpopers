@@ -21,8 +21,16 @@ async function cargarConvocatorias() {
       // Porcentaje de cupos ocupados para la barra (ej: 8 de 12 = 67%)
       const porcentaje = Math.round(c.ocupados / c.cupos * 100);
 
+      // Si quedan 4 cupos o menos, la tarjeta avisa que se acaban
+      const quedan = c.cupos - c.ocupados;
+      let aviso = "";
+      if (quedan <= 4) {
+        aviso = `<span class="etiqueta etiqueta-ahora">¡Últimos ${quedan} cupos!</span>`;
+      }
+
       const card = document.createElement("article");
       card.className = "tarjeta convocatoria filtrable";
+      if (quedan <= 4) card.classList.add("pocos");
       card.dataset.tipo = categoria.id;   // para el filtro: "show" o "concurso"
       card.innerHTML = `
         <div class="cartel cartel-${c.cartel}">
@@ -36,6 +44,7 @@ async function cargarConvocatorias() {
           <p class="destacado">Cierra el ${c.cierre}</p>
         </div>
         <div class="cupos">
+          ${aviso}
           <p>Cupos: ${c.ocupados} de ${c.cupos} elencos</p>
           <div class="barra"><span style="width: ${porcentaje}%"></span></div>
         </div>
