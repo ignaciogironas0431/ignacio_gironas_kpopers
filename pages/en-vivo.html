@@ -8,6 +8,8 @@
   <!-- Fuentes de Google: Anton para títulos, Inter para texto -->
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <!-- "../" significa: salir de la carpeta pages y buscar en la principal -->
+  <!-- Ícono de la pestaña -->
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/styles.css">
 </head>
 <body>
@@ -39,20 +41,24 @@
   <main>
     <!-- ENCABEZADO -->
     <section class="pagina-encabezado">
-      <span class="etiqueta etiqueta-ahora">Hoy · Sáb 5 dic</span>
+      <span class="etiqueta etiqueta-ahora">Hoy · Vie 18 dic</span>
       <h1>Hoy en la plaza</h1>
-      <p>Aniversario TXT · Plaza Camacho. Mira qué está pasando y qué sigue.</p>
+      <p>RPD abierto y proyección nocturna · Plaza Camacho. Mira qué está pasando y qué sigue.</p>
+      <!-- El JavaScript escribe aquí qué está pasando según la hora -->
+      <p class="destacado" id="estado-vivo">Revisando la hora…</p>
       <p class="aviso">Horario publicado por el organizador. Si algo cambia, se avisa por WhatsApp.</p>
     </section>
 
     <!-- CRONOGRAMA A LA IZQUIERDA, MAPA CHICO A LA DERECHA -->
     <section class="con-aside-derecha">
-      <ul class="horario">
-        <li class="pasado"><strong>16:30</strong><div><b>Apertura y bienvenida</b><small>Sectores de abajo</small></div><span class="etiqueta">Terminó</span></li>
-        <li class="pasado"><strong>17:00</strong><div><b>Show de covers</b><small>Sectores de abajo</small></div><span class="etiqueta">Terminó</span></li>
-        <li class="ahora"><strong>18:00</strong><div><b>Rifa y juegos</b><small>Sectores de abajo</small></div><span class="etiqueta etiqueta-ahora">Ahora</span></li>
-        <li><strong>19:00</strong><div><b>RPD temático de TXT</b><small>Sectores de abajo</small></div><span class="etiqueta">Sigue</span></li>
-        <li><strong>20:00</strong><div><b>Proyección y cierre</b><small>Sectores de arriba</small></div><span class="etiqueta">Después</span></li>
+      <!-- Cada actividad guarda su hora en data-hora; el JavaScript
+           la compara con la hora actual y marca Terminó / Ahora / Sigue -->
+      <ul class="horario" id="cronograma" data-fin="22:00">
+        <li data-hora="16:30"><strong>16:30</strong><div><b>RPD · Ronda de calentamiento</b><small>Sectores de abajo</small></div><span class="etiqueta">Después</span></li>
+        <li data-hora="17:00"><strong>17:00</strong><div><b>RPD · Ronda de girl groups</b><small>Sectores de abajo</small></div><span class="etiqueta">Después</span></li>
+        <li data-hora="18:00"><strong>18:00</strong><div><b>RPD · Ronda de boy groups</b><small>Sectores de abajo</small></div><span class="etiqueta">Después</span></li>
+        <li data-hora="19:00"><strong>19:00</strong><div><b>RPD · Ronda libre y trivia</b><small>Sectores de abajo</small></div><span class="etiqueta">Después</span></li>
+        <li data-hora="20:00"><strong>20:00</strong><div><b>Proyección nocturna</b><small>Sectores de arriba</small></div><span class="etiqueta">Después</span></li>
       </ul>
 
       <aside class="caja">
@@ -86,7 +92,7 @@
           </div>
         </div>
         <a class="boton boton-borde" href="mapa.html">Ver mapa de la plaza</a>
-        <a class="boton boton-verde" href="https://wa.me/?text=Cambio%20en%20el%20Aniversario%20TXT%3A%20">Avisar un cambio a mi grupo</a>
+        <a class="boton boton-verde" href="https://wa.me/?text=Cambio%20en%20la%20plaza%20hoy%3A%20">Avisar un cambio a mi grupo</a>
       </aside>
     </section>
 
@@ -116,5 +122,6 @@
     </div>
   </footer>
 
+  <script src="../assets/js/en-vivo.js"></script>
 </body>
 </html>

@@ -3,11 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aniversario TXT · K-Agenda</title>
+  <title>Evento · K-Agenda</title>
 
   <!-- Fuentes de Google: Anton para títulos, Inter para texto -->
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <!-- "../" significa: salir de la carpeta pages y buscar en la principal -->
+  <!-- Ícono de la pestaña -->
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/styles.css">
 </head>
 <body>
@@ -37,50 +39,47 @@
   </div>
 
   <main>
-    <!-- EVENTO A LA IZQUIERDA, DATOS A LA DERECHA -->
-    <section class="con-aside-derecha">
+    <!-- Mientras carga el JSON se ve este mensaje -->
+    <p class="aviso" id="estado">Cargando evento…</p>
+
+    <!-- FICHA: el JavaScript la llena con los datos de eventos.json -->
+    <section class="con-aside-derecha" id="ficha" hidden>
       <div class="evento-info">
         <a class="volver" href="agenda.html">← Cartelera</a>
-        <div class="cartel cartel-grande cartel-aniversario">
+        <div class="cartel cartel-grande" id="cartel">
           <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <b>TXT</b>
+          <b id="palabra"></b>
         </div>
-        <span class="etiqueta">Aniversario</span>
-        <h1>Aniversario TXT</h1>
-        <p class="lead">El fanclub de TXT celebra un año más de TXT con shows de covers, rifas, juegos y un RPD temático. La entrada es libre y todos pueden participar.</p>
+        <span class="etiqueta" id="tipo"></span>
+        <h1 id="nombre"></h1>
+        <p class="lead" id="descripcion"></p>
 
         <h2 class="subtitulo">Programa del día</h2>
-        <ul class="horario">
-          <li><strong>16:30</strong><div><b>Apertura y bienvenida</b><small>Sectores de abajo</small></div></li>
-          <li><strong>17:00</strong><div><b>Show de covers</b><small>Sectores de abajo</small></div></li>
-          <li><strong>18:00</strong><div><b>Rifa y juegos</b><small>Sectores de abajo</small></div></li>
-          <li><strong>19:00</strong><div><b>RPD temático de TXT</b><small>Sectores de abajo</small></div></li>
-          <li><strong>20:00</strong><div><b>Proyección y cierre</b><small>Sectores de arriba</small></div></li>
-        </ul>
+        <ul class="horario" id="programa"></ul>
       </div>
 
       <aside class="caja">
         <dl class="datos-evento">
-          <div><dt>Fecha</dt><dd>Sábado 5 dic</dd></div>
-          <div><dt>Horario</dt><dd>16:30 – 21:00</dd></div>
-          <div><dt>Lugar</dt><dd>Sectores de abajo y de arriba · Plaza Camacho</dd></div>
-          <div><dt>Organiza</dt><dd>Fanclub TXT</dd></div>
-          <div><dt>Fandom</dt><dd>TXT</dd></div>
+          <div><dt>Fecha</dt><dd id="fecha"></dd></div>
+          <div><dt>Horario</dt><dd id="horario"></dd></div>
+          <div><dt>Lugar</dt><dd id="lugar"></dd></div>
+          <div><dt>Organiza</dt><dd id="organiza"></dd></div>
+          <div><dt>Fandom</dt><dd id="fandom"></dd></div>
         </dl>
-        <a class="boton boton-verde" href="https://wa.me/?text=Aniversario%20TXT%20%C2%B7%20S%C3%A1b%205%20dic%20%C2%B7%2016%3A30%20%C2%B7%20Plaza%20Camacho">Compartir en WhatsApp</a>
+        <a class="boton boton-verde" id="compartir" target="_blank">Compartir en WhatsApp</a>
         <!-- Abre Google Calendar con el evento ya escrito -->
-        <a class="boton boton-borde" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Aniversario+TXT&amp;dates=20261205T163000/20261205T210000&amp;ctz=America/La_Paz&amp;location=Plaza+Camacho,+La+Paz&amp;details=Shows+de+covers,+rifas,+juegos+y+RPD+tem%C3%A1tico.+M%C3%A1s+info+en+K-Agenda." target="_blank">Añadir al calendario</a>
+        <a class="boton boton-borde" id="calendario" target="_blank">Añadir al calendario</a>
         <a class="enlace" href="en-vivo.html">Ver en vivo el día del evento →</a>
-        <a class="enlace" href="formulario.html?id=aniversario-txt">Inscribir a mi elenco en este evento →</a>
+        <a class="enlace" id="extra" hidden></a>
       </aside>
     </section>
 
-    <!-- WHATSAPP DEL FANCLUB -->
-    <section class="banners">
-      <article class="banner">
+    <!-- GRUPO DEL FANCLUB: solo aparece si el evento tiene grupo -->
+    <section class="banners" id="bloque-grupo" hidden>
+      <article class="banner banner-whatsapp">
         <h3>Avisos del día en WhatsApp</h3>
-        <p>Los cambios de último momento se avisan en el grupo del fanclub de TXT.</p>
-        <a class="boton boton-verde" href="https://chat.whatsapp.com/IuOP7Q9NtVlIJ3POjCuzLT" target="_blank">Unirme al grupo</a>
+        <p>Los cambios de último momento se avisan en el grupo de quien organiza.</p>
+        <a class="boton boton-verde" id="grupo" target="_blank">Unirme al grupo</a>
       </article>
     </section>
   </main>
@@ -101,5 +100,6 @@
     </div>
   </footer>
 
+  <script src="../assets/js/evento.js"></script>
 </body>
 </html>

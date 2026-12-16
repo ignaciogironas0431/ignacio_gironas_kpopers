@@ -543,7 +543,9 @@ section > h2 + p { margin-top: 8px; color: var(--texto-suave); }
   background-color: var(--fondo-tarjeta);
 }
 .horario strong { font-size: 20px; color: var(--cian); }
-.horario div { flex: 1; display: flex; flex-direction: column; }
+.horario div { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+/* Que las columnas no se estiren más que la pantalla */
+.con-aside-derecha > * { min-width: 0; }
 .horario b { font-weight: 600; }
 .horario small { font-size: 13px; color: var(--texto-suave); }
 .horario li.pasado { opacity: 0.5; }

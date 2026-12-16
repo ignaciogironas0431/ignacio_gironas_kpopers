@@ -1,0 +1,94 @@
+{
+  "eventos": [
+    {
+      "id": "rpd-abierto",
+      "nombre": "RPD abierto de la plaza",
+      "tipo": "RPD abierto",
+      "cartel": "rpd",
+      "palabra": "RPD",
+      "fecha": "Viernes 18 dic",
+      "horario": "16:30 – 20:00",
+      "lugar": "Sectores de abajo · Plaza Camacho",
+      "organiza": "Comunidad K-pop de la plaza",
+      "fandom": "Todos",
+      "descripcion": "Random Play Dance abierto: suena una canción y quien se la sabe entra al centro a bailar. No hace falta inscribirse, solo llegar.",
+      "programa": [
+        { "hora": "16:30", "que": "Ronda de calentamiento", "donde": "Sectores de abajo" },
+        { "hora": "17:00", "que": "Ronda de girl groups", "donde": "Sectores de abajo" },
+        { "hora": "18:00", "que": "Ronda de boy groups", "donde": "Sectores de abajo" },
+        { "hora": "19:00", "que": "Ronda libre y trivia", "donde": "Sectores de abajo" }
+      ],
+      "inicio": "20261218T163000",
+      "fin": "20261218T200000",
+      "grupo": "",
+      "extra": { "texto": "Ver qué canciones pueden sonar", "enlace": "rpd.html" }
+    },
+    {
+      "id": "proyeccion-nocturna",
+      "nombre": "Proyección nocturna",
+      "tipo": "Proyección",
+      "cartel": "proyeccion",
+      "palabra": "CINE",
+      "fecha": "Viernes 18 dic",
+      "horario": "20:00 – 22:00",
+      "lugar": "Sectores de arriba · Plaza Camacho",
+      "organiza": "Fanclub ENHYPEN",
+      "fandom": "ENHYPEN y amigos",
+      "descripcion": "Proyectamos los MVs y presentaciones del año en la pared de los sectores de arriba. Trae chamarra: a esa hora hace frío.",
+      "programa": [
+        { "hora": "20:00", "que": "MVs del año", "donde": "Sectores de arriba" },
+        { "hora": "21:00", "que": "Presentaciones en vivo y fanchants", "donde": "Sectores de arriba" }
+      ],
+      "inicio": "20261218T200000",
+      "fin": "20261218T220000",
+      "grupo": "https://chat.whatsapp.com/E8ZpIXxCcrPHpuhVy7plJF",
+      "extra": null
+    },
+    {
+      "id": "aniversario-txt",
+      "nombre": "Aniversario TXT",
+      "tipo": "Aniversario",
+      "cartel": "aniversario",
+      "palabra": "TXT",
+      "fecha": "Sábado 19 dic",
+      "horario": "16:30 – 21:00",
+      "lugar": "Sectores de abajo y de arriba · Plaza Camacho",
+      "organiza": "Fanclub TXT",
+      "fandom": "TXT",
+      "descripcion": "El fanclub de TXT celebra un año más con shows de covers, rifas, juegos y un RPD temático. La entrada es libre y todos pueden participar.",
+      "programa": [
+        { "hora": "16:30", "que": "Apertura y bienvenida", "donde": "Sectores de abajo" },
+        { "hora": "17:00", "que": "Show de covers", "donde": "Sectores de abajo" },
+        { "hora": "18:00", "que": "Rifa y juegos", "donde": "Sectores de abajo" },
+        { "hora": "19:00", "que": "RPD temático de TXT", "donde": "Sectores de abajo" },
+        { "hora": "20:00", "que": "Proyección y cierre", "donde": "Sectores de arriba" }
+      ],
+      "inicio": "20261219T163000",
+      "fin": "20261219T210000",
+      "grupo": "https://chat.whatsapp.com/IuOP7Q9NtVlIJ3POjCuzLT",
+      "extra": { "texto": "Inscribir a mi elenco en el show", "enlace": "formulario.html?id=aniversario-txt" }
+    },
+    {
+      "id": "feria-trueque",
+      "nombre": "Feria de trueque",
+      "tipo": "Trueque",
+      "cartel": "trueque",
+      "palabra": "TRUEQUE",
+      "fecha": "Domingo 20 dic",
+      "horario": "16:30 – 19:00",
+      "lugar": "Sectores de abajo · Plaza Camacho",
+      "organiza": "Fanclub LE SSERAFIM",
+      "fandom": "Todos",
+      "descripcion": "Trae tus photocards repetidas, tu binder y tus toploaders. Se cambia mano a mano; también hay venta de fanmade.",
+      "programa": [
+        { "hora": "16:30", "que": "Armado de mesas", "donde": "Sector F" },
+        { "hora": "17:00", "que": "Trueque de photocards", "donde": "Sectores E, F y G" },
+        { "hora": "18:00", "que": "Venta de fanmade", "donde": "Sector G" }
+      ],
+      "inicio": "20261220T163000",
+      "fin": "20261220T190000",
+      "grupo": "https://chat.whatsapp.com/BBGR3a1MjbO5ORWgonJJqz",
+      "extra": null
+    }
+  ]
+}

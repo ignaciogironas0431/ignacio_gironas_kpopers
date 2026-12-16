@@ -8,6 +8,8 @@
   <!-- Fuentes de Google: Anton para títulos, Inter para texto -->
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <!-- "../" significa: salir de la carpeta pages y buscar en la principal -->
+  <!-- Ícono de la pestaña -->
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/styles.css">
 </head>
 <body>
@@ -51,7 +53,8 @@
       <aside class="caja">
         <p class="legend">Día</p>
         <div class="filtros" data-filtro="dia">
-          <button class="filtro activo" data-valor="todos">Toda la semana</button>
+          <button class="filtro activo" data-valor="todos">Todos los días</button>
+          <button class="filtro" data-valor="miercoles">Miércoles</button>
           <button class="filtro" data-valor="viernes">Viernes</button>
           <button class="filtro" data-valor="sabado">Sábado</button>
           <button class="filtro" data-valor="domingo">Domingo</button>
@@ -70,7 +73,7 @@
 
       <div class="dias">
         <div class="dia filtrable" data-dia="viernes">
-          <h2 class="subtitulo">Viernes 4 dic</h2>
+          <h2 class="subtitulo">Viernes 18 dic</h2>
           <div class="tarjetas">
             <article class="tarjeta filtrable" data-tipo="rpd">
               <div class="cartel cartel-rpd">
@@ -80,12 +83,22 @@
               <span class="etiqueta">RPD abierto</span>
               <h3>RPD abierto de la plaza</h3>
               <p>16:30 · Sectores de abajo</p>
-              <a href="rpd.html">Ver repertorio</a>
+              <a href="evento.html?id=rpd-abierto">Ver ficha</a>
+            </article>
+            <article class="tarjeta filtrable" data-tipo="proyeccion">
+              <div class="cartel cartel-proyeccion">
+                <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <b>CINE</b>
+              </div>
+              <span class="etiqueta">Proyección</span>
+              <h3>Proyección nocturna</h3>
+              <p>20:00 · Sectores de arriba</p>
+              <a href="evento.html?id=proyeccion-nocturna">Ver ficha</a>
             </article>
           </div>
         </div>
         <div class="dia filtrable" data-dia="sabado">
-          <h2 class="subtitulo">Sábado 5 dic</h2>
+          <h2 class="subtitulo">Sábado 19 dic</h2>
           <div class="tarjetas">
             <article class="tarjeta filtrable" data-tipo="aniversario">
               <div class="cartel cartel-aniversario">
@@ -95,12 +108,12 @@
               <span class="etiqueta">Aniversario</span>
               <h3>Aniversario TXT</h3>
               <p>16:30 · Sectores de abajo</p>
-              <a href="evento.html">Ver ficha</a>
+              <a href="evento.html?id=aniversario-txt">Ver ficha</a>
             </article>
           </div>
         </div>
         <div class="dia filtrable" data-dia="domingo">
-          <h2 class="subtitulo">Domingo 6 dic</h2>
+          <h2 class="subtitulo">Domingo 20 dic</h2>
           <div class="tarjetas">
             <article class="tarjeta filtrable" data-tipo="trueque">
               <div class="cartel cartel-trueque">
@@ -110,12 +123,12 @@
               <span class="etiqueta">Trueque</span>
               <h3>Feria de trueque</h3>
               <p>16:30 · Sectores de abajo</p>
-              <a href="evento.html">Ver ficha</a>
+              <a href="evento.html?id=feria-trueque">Ver ficha</a>
             </article>
           </div>
         </div>
-        <div class="dia filtrable" data-dia="viernes">
-          <h2 class="subtitulo">Viernes 11 dic</h2>
+        <div class="dia filtrable" data-dia="miercoles">
+          <h2 class="subtitulo">Miércoles 23 dic</h2>
           <div class="tarjetas">
             <article class="tarjeta filtrable" data-tipo="show">
               <div class="cartel cartel-show">
@@ -127,20 +140,10 @@
               <p>16:30 · Sectores de abajo</p>
               <a href="formulario.html?id=noche-girl-groups">Inscribir a mi elenco</a>
             </article>
-            <article class="tarjeta filtrable" data-tipo="proyeccion">
-              <div class="cartel cartel-proyeccion">
-                <div class="barras"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <b>CINE</b>
-              </div>
-              <span class="etiqueta">Proyección</span>
-              <h3>Proyección nocturna</h3>
-              <p>20:00 · Sectores de arriba</p>
-              <a href="evento.html">Ver ficha</a>
-            </article>
           </div>
         </div>
         <div class="dia filtrable" data-dia="sabado">
-          <h2 class="subtitulo">Sábado 19 dic</h2>
+          <h2 class="subtitulo">Sábado 26 dic</h2>
           <div class="tarjetas">
             <article class="tarjeta filtrable" data-tipo="concurso">
               <div class="cartel cartel-concurso">

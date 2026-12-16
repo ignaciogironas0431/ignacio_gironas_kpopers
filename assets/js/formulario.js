@@ -61,8 +61,9 @@ formulario.addEventListener("submit", function (evento) {
     "Duración de la pista: " + formulario.duracion.value + "\n" +
     "Representante: " + formulario.representante.value;
 
-  // Abrimos WhatsApp con el mensaje listo y pasamos a la confirmación
-  const enlace = "https://wa.me/" + elegida.whatsapp + "?text=" + encodeURIComponent(mensaje);
+  // Abrimos WhatsApp con el mensaje listo y pasamos a la confirmación.
+  // No ponemos un número: tú eliges el chat del organizador o de tu fanclub.
+  const enlace = "https://wa.me/?text=" + encodeURIComponent(mensaje);
   window.open(enlace);
   window.location.href = "confirmacion.html";
 });
