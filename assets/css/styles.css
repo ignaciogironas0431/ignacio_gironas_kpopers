@@ -231,22 +231,56 @@ img {
   border-bottom: 1px solid var(--borde);
 }
 
+/* Botón hamburguesa (3 rayitas) */
+.boton-menu {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  background: none;
+  cursor: pointer;
+}
+.boton-menu span {
+  display: block;
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--texto);
+  transition: transform 0.2s, opacity 0.2s;
+}
+/* Abierto: las rayitas forman una X */
+.boton-menu.abierto span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+.boton-menu.abierto span:nth-child(2) { opacity: 0; }
+.boton-menu.abierto span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+/* En celular el menú está escondido hasta tocar la hamburguesa */
+.menu {
+  display: none;
+  width: 100%;
+}
+.menu.abierto { display: block; }
+
 .menu ul {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px 16px;
+  flex-direction: column;   /* en celular, uno debajo del otro */
   margin: 0;
   padding: 0;
   list-style: none;
 }
 .menu a {
+  display: block;
+  padding: 14px 4px;        /* grande para tocar con el dedo */
+  border-bottom: 1px solid var(--borde);
   color: var(--texto-suave);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 600;
 }
 .menu a.activo {
-  color: var(--texto);
-  border-bottom: 2px solid var(--magenta);
+  color: var(--magenta);
 }
 
 .boton-cabecera {
@@ -887,10 +921,12 @@ details p { margin-top: 8px; color: var(--texto-suave); }
 /* Cajitas con los datos */
 .datos {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 12px;
   width: 100%;
 }
+/* La parte que suena es el dato más largo: ocupa toda la fila */
+.datos .dato:first-child { grid-column: 1 / -1; }
 .dato {
   display: flex;
   flex-direction: column;
@@ -957,6 +993,7 @@ details p { margin-top: 8px; color: var(--texto-suave); }
 .video { width: 100%; max-width: 340px; margin: 0 auto; }
 .video iframe {
   width: 100%;
+  height: auto;            /* el alto sale de la proporción */
   aspect-ratio: 9 / 16;
   background-color: var(--fondo-suave);   /* se ve mientras carga */
   border: none;
@@ -1080,6 +1117,14 @@ details p { margin-top: 8px; color: var(--texto-suave); }
   h1 { font-size: 61px; }
 
   .boton-cabecera { display: inline-block; }
+
+  /* En computadora: sin hamburguesa, el menú siempre visible en fila */
+  .cabecera { flex-wrap: nowrap; }
+  .boton-menu { display: none; }
+  .menu { display: block; width: auto; }
+  .menu ul { flex-direction: row; gap: 24px; }
+  .menu a { padding: 4px 0; border-bottom: 2px solid transparent; font-size: 16px; }
+  .menu a.activo { color: var(--texto); border-bottom-color: var(--magenta); }
 
   section { padding-top: 64px; padding-bottom: 0; }
 

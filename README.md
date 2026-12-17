@@ -45,6 +45,7 @@ assets/img/           Ícono de la pestaña
 | `cancion.js` | Muestra una canción según `?id=`, con su video y la parte que suena |
 | `convocatorias.js` | Calcula los cupos que quedan y avisa cuando son pocos |
 | `formulario.js` | Arma el mensaje con los 6 datos y abre WhatsApp (`wa.me/?text=`) |
+| `menu.js` | Abre y cierra el menú hamburguesa en celular |
 | `en-vivo.js` | Compara la hora actual con el cronograma y marca Terminó / Ahora / Sigue |
 
 Para probar En vivo a otra hora: `pages/en-vivo.html?hora=18:15`.

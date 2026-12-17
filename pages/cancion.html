@@ -18,6 +18,12 @@
   <header class="cabecera">
     <a class="logo" href="../index.html">K-Agenda</a>
 
+    <!-- Botón hamburguesa: solo se ve en celular -->
+    <button class="boton-menu" id="boton-menu" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+
     <nav class="menu">
       <ul>
         <li><a href="../index.html">Inicio</a></li>
@@ -51,7 +57,8 @@
         <!-- Izquierda: short de YouTube y navegación -->
         <div class="video-col">
           <div class="video">
-            <iframe id="video" title="Short de la canción" allowfullscreen></iframe>
+            <!-- width y height le dicen a YouTube el tamaño desde el inicio -->
+            <iframe id="video" title="Short de la canción" width="360" height="640" allowfullscreen></iframe>
           </div>
           <nav class="canciones">
             <a id="anterior" href="#">‹ Canción anterior</a>
@@ -115,5 +122,6 @@
   <!-- JavaScript de esta página -->
   <script src="../assets/js/cancion.js"></script>
 
+  <script src="../assets/js/menu.js"></script>
 </body>
 </html>

@@ -49,6 +49,11 @@ async function cargarCancion() {
 
 
   /* ===== 5. EL VIDEO ===== */
+  // Mostramos la ficha ANTES de poner el video: si YouTube carga
+  // mientras la ficha está oculta, el reproductor queda chiquito.
+  estado.textContent = "";
+  ficha.hidden = false;
+
   const video = document.querySelector("#video");
   const coreografia = document.querySelector("#coreografia");
 
@@ -117,8 +122,6 @@ async function cargarCancion() {
     otras.append(card);
   }
 
-  estado.textContent = "";
-  ficha.hidden = false;
 }
 
 
